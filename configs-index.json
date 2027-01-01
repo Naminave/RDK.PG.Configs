@@ -2,7 +2,7 @@
   "schema": "rdk-playground-configs-index/v1",
   "schema_version": 3,
   "version": "2.1.7",
-  "generated_at": "2027-01-01T20:18:09.115Z",
+  "generated_at": "2027-01-01T20:35:36.152Z",
   "parsers_base_url": "https://naminave.github.io/RDK.PG.Modules",
   "games": [
     {
