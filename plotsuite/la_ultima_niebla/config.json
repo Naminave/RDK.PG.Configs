@@ -1,0 +1,106 @@
+{
+  "schema": "rdk-playground-config/v3",
+  "schema_version": 3,
+  "game_id": "la_ultima_niebla",
+  "title": "La Última Niebla (PLOTBook Reference)",
+  "platform": "plotsuite",
+  "parser_id": "plotsuite-universal",
+  "runtime": "js-esm",
+  "compatibility": {
+    "parser_api_version": 1,
+    "playground_api_version": 2
+  },
+  "play_plot_role": {
+    "play": "Reader (Paper/Sepia/Dark/PLOT themes), live teleprompter (90-220 WPM), board/note audio & image viewer.",
+    "plot": "Non-destructive transcript editing, teleprompter cue tuning, PLOTThemeAdapter theme import, gate unlock, and .plotbook.json / .plottranscript.json export."
+  },
+  "description": "Declarative PLOTSuite V3 profile for PLOTBook demo works ('La Última Niebla' / UniversalTranscriptDB 1.0 & PlotHeadlessSnapshot 1.0).",
+  "developer": "PLOTSuite",
+  "publisher": "RDK Hub",
+  "author": "Editorial Demo",
+  "engine": {
+    "id": "plotsuite-book",
+    "name": "PLOTBook Headless Engine",
+    "vendor": "PLOTSuite",
+    "kind": "editorial-runtime"
+  },
+  "middleware": [
+    "plotsuite-universal"
+  ],
+  "version": "2.0.1",
+  "tags": [
+    "plotsuite",
+    "plotbook",
+    "v3",
+    "teleprompter",
+    "reader",
+    "themes",
+    "mermaid"
+  ],
+  "embed_defaults": {
+    "backgroundMode": "opaque",
+    "type": "reader",
+    "ui": "minimal",
+    "teleprompterWpm": 140
+  },
+  "integrity": {
+    "algorithm": "sha256"
+  },
+  "sources": [
+    {
+      "id": "headless-snapshot",
+      "label": "PlotHeadlessSnapshot 1.0",
+      "kind": "plotsuite_json",
+      "entry": "la_ultima_niebla.plotbook.json"
+    },
+    {
+      "id": "transcript-db",
+      "label": "UniversalTranscriptDB 1.0",
+      "kind": "plotsuite_json",
+      "entry": "la_ultima_niebla.plottranscript.json"
+    }
+  ],
+  "editions": {
+    "SNAPSHOT": {
+      "label": "Headless Snapshot 1.0",
+      "entry": "la_ultima_niebla.plotbook.json",
+      "locale": "es",
+      "format": "PlotHeadlessSnapshot/1.0"
+    },
+    "TRANSCRIPT": {
+      "label": "Universal Transcript DB 1.0",
+      "entry": "la_ultima_niebla.plottranscript.json",
+      "locale": "es",
+      "format": "UniversalTranscriptDB/1.0"
+    }
+  },
+  "plotsuite": {
+    "snapshot_schema": "PlotHeadlessSnapshot/1.0",
+    "transcript_db_version": "1.0",
+    "default_theme": "pastel-atelier",
+    "supports_themes": true,
+    "supports_teleprompter": true,
+    "supports_reader": true,
+    "supports_mermaid": true,
+    "supports_highlights": true,
+    "supports_commentary": true,
+    "supports_gates": true,
+    "teleprompter_wpm_default": 140,
+    "file_extensions": [
+      ".plotbook.json",
+      ".plottranscript.json",
+      ".plottheme.json",
+      ".json"
+    ]
+  },
+  "cli": {
+    "supports_headless_session": true,
+    "list_method": "listUnifiedAssets",
+    "export_method": "exportAsset",
+    "default_export_format": "json",
+    "supported_formats": [
+      "json",
+      "md"
+    ]
+  }
+}

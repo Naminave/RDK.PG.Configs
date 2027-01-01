@@ -1,0 +1,82 @@
+{
+  "schema": "rdk-playground-config/v3",
+  "schema_version": 3,
+  "game_id": "vigilante_8_demo",
+  "title": "Vigilante 8 (Europe) (Demo) (PS1)",
+  "platform": "psx",
+  "parser_id": "psx-luxoflux",
+  "experimental": true,
+  "runtime": "js-esm",
+  "compatibility": {
+    "parser_api_version": 1,
+    "playground_api_version": 2
+  },
+  "version": "2.0.0",
+  "description": "Experimental Luxoflux IFF/XOBF PS1 profile for Vigilante 8 (Europe) (Demo): 4 .EXP containers (45 XOBFs, 539 valid meshes, 796 TIM textures), .SND SPU ADPCM banks (diff=0), WARNING.TIM, and 2 MDEC .STR FMVs.",
+  "developer": "Luxoflux",
+  "publisher": "Activision",
+  "engine": {
+    "id": "luxoflux-psx",
+    "name": "Luxoflux IFF/XOBF PSX Engine",
+    "vendor": "Luxoflux",
+    "kind": "engine-proprietary"
+  },
+  "middleware": [
+    "psx-luxoflux"
+  ],
+  "tags": [
+    "psx",
+    "ps1",
+    "luxoflux",
+    "iff",
+    "xobf",
+    "snd",
+    "tim",
+    "str",
+    "experimental"
+  ],
+  "disc": {
+    "layout": "iso_tree",
+    "sector_raw_bytes": 2352,
+    "mode2_form1_user_offset": 24,
+    "mode2_form1_user_bytes": 2048,
+    "mode2_subheader_offset": 16,
+    "mode2_form2_stride_bytes": 2336,
+    "extract_loose_files": false,
+    "executables": [
+      "SLED_012.50",
+      "V8DEMO.EXE"
+    ]
+  },
+  "regions": {
+    "EUR": {
+      "exe": "SLED_012.50",
+      "volume_id": "VIGILANTE8",
+      "disc_size_bytes": 12832512,
+      "notes": "Track 1 ISO (23 entries) + Track 2 Red Book CDDA (REDBOOK/CHASSEY.RAW starts at LBA 5681)."
+    }
+  },
+  "formats": {
+    "exp_iff": {
+      "max_preview_images": 32,
+      "files": [
+        "V8/COMMON.EXP",
+        "V8/HUD/ARMS.EXP",
+        "V8/SHELL/VEHICLES.EXP",
+        "V8/TERRAIN/OILFIELD.EXP"
+      ],
+      "prim_size_table_vma": "0x8005DDF8",
+      "prim_size_table_bytes": 64
+    },
+    "snd_adpcm": {
+      "files": [
+        "V8/SHELL/SOUNDS.SND",
+        "V8/SOUNDS/MAIN.SND"
+      ],
+      "notes": "u16 count + u16 spu_div8 + count*(u16 off_div8, u16 pitch) + raw SPU ADPCM (exact diff=0)."
+    }
+  },
+  "ui_and_video": {
+    "video_fps": 15
+  }
+}

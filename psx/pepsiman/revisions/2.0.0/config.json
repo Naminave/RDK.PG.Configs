@@ -1,0 +1,93 @@
+{
+  "schema": "rdk-playground-config/v3",
+  "schema_version": 3,
+  "game_id": "pepsiman",
+  "title": "Pepsiman: The Running Hero (PS1)",
+  "platform": "psx",
+  "parser_id": "psx-kid",
+  "experimental": true,
+  "runtime": "js-esm",
+  "compatibility": {
+    "parser_api_version": 1,
+    "playground_api_version": 2
+  },
+  "version": "2.0.0",
+  "description": "Experimental KID PsyQ + CDDATA TOC-16 PS1 profile for Pepsiman (Japan, SLPS-01762): 46/144 TOC-16 containers (2,170 TIM, 134 SEQ, 54 TOD, 9 VH/VB pBAV, 2 TMD, 1 PIC), CDEXEC MIPS overlays at 0x800F0000 (1004..1009), and 6 MDEC BS v2 .STR FMVs.",
+  "developer": "KID",
+  "publisher": "KID",
+  "engine": {
+    "id": "kid-psx",
+    "name": "KID PSX Engine (PsyQ + CDDATA TOC-16)",
+    "vendor": "KID",
+    "kind": "engine-proprietary"
+  },
+  "middleware": [
+    "psx-kid"
+  ],
+  "tags": [
+    "psx",
+    "ps1",
+    "kid",
+    "psyq",
+    "cddata",
+    "toc16",
+    "tim",
+    "str",
+    "experimental"
+  ],
+  "disc": {
+    "layout": "iso_tree",
+    "sector_raw_bytes": 2352,
+    "mode2_form1_user_offset": 24,
+    "mode2_form1_user_bytes": 2048,
+    "mode2_subheader_offset": 16,
+    "mode2_form2_stride_bytes": 2336,
+    "extract_loose_files": false,
+    "executables": [
+      "SLPS_017.62"
+    ]
+  },
+  "regions": {
+    "JP": {
+      "exe": "SLPS_017.62",
+      "serial": "SLPS-01762",
+      "volume_id": "PepsimanTheRunningHero",
+      "notes": "Pepsiman (Japan) (Track 1) + Red Book CDDA tracks 2..8."
+    }
+  },
+  "formats": {
+    "cddata_toc": {
+      "dir": "CDDATA/",
+      "struct": "<II4sHH",
+      "entry_bytes": 16,
+      "max_preview_images": 48,
+      "max_preview_per_container": 8,
+      "container_count": 46,
+      "non_toc_count": 98,
+      "subentry_totals": {
+        "TIM": 2170,
+        "SEQ": 134,
+        "TOD": 54,
+        "VH": 9,
+        "VB": 9,
+        "TMD": 2,
+        "PIC": 1
+      }
+    },
+    "cdexec_overlays": {
+      "load_vma": "0x800F0000",
+      "files": [
+        "CDDATA/1/1004.",
+        "CDDATA/1/1005.",
+        "CDDATA/1/1006.",
+        "CDDATA/1/1007.",
+        "CDDATA/1/1008.",
+        "CDDATA/1/1009."
+      ],
+      "notes": "Byte-identical 64,952 B MIPS R3000 overlays (code start 0x9B0)."
+    }
+  },
+  "ui_and_video": {
+    "video_fps": 15
+  }
+}

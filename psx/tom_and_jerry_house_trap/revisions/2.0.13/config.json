@@ -1,0 +1,1015 @@
+{
+  "schema": "rdk-playground-config/v1",
+  "schema_version": 3,
+  "game_id": "tom_and_jerry_house_trap",
+  "title": "Tom and Jerry in House Trap (PS1)",
+  "platform": "psx",
+  "parser_id": "psx-warthog",
+  "runtime": "js-esm",
+  "compatibility": {
+    "parser_api_version": 1,
+    "playground_api_version": 2
+  },
+  "description": "Declarative PS1 asset inspection profile for Tom and Jerry in House Trap retail and prototype builds (.S3D, .M3D, .M3A, .WEC, .TIM/.RAW, SFX and XA audio).",
+  "developer": "Warthog Games",
+  "publisher": "NewKidCo",
+  "engine": {
+    "id": "warthog-psx",
+    "name": "Warthog PSX Engine",
+    "vendor": "Warthog Games",
+    "kind": "engine-middleware"
+  },
+  "middleware": [
+    "psx-warthog"
+  ],
+  "version": "2.0.13",
+  "tags": [
+    "psx",
+    "ps1",
+    "warthog",
+    "3d",
+    "s3d",
+    "m3d",
+    "xa",
+    "adpcm"
+  ],
+  "embed_defaults": {
+    "backgroundMode": "opaque",
+    "renderer": "webgl2",
+    "pip": false,
+    "ui": "full"
+  },
+  "integrity": {
+    "algorithm": "sha256"
+  },
+  "sources": [
+    {
+      "id": "Resources",
+      "label": "Resources",
+      "kind": "resource_container",
+      "entry": "RESOURCE.RES"
+    }
+  ],
+  "regions": {
+    "USA": {
+      "exe": "SLUS_011.91",
+      "resource_lba": 23,
+      "resource_entries": 239,
+      "refresh_rate_hz": 59.94,
+      "overlay_load_vma": "0x8003BD28"
+    },
+    "EUR": {
+      "exe": "SLES_031.81",
+      "resource_lba": 23,
+      "resource_entries": 239,
+      "refresh_rate_hz": 50,
+      "overlay_load_vma": "0x8003BD40"
+    },
+    "JP": {
+      "exe": "SLPM_870.34",
+      "resource_lba": 146,
+      "resource_entries": 242,
+      "refresh_rate_hz": 59.94,
+      "overlay_load_vma": "0x8004C418"
+    }
+  },
+  "builds": {
+    "preview_2000_06_26": {
+      "build_type": "prototype",
+      "label": "June 26, 2000 preview",
+      "build_date": "2000-06-26",
+      "metadata_source": "Hidden Palace prototype listing",
+      "overlay_load_vma": "0x80042000",
+      "overlay_load_vma_source": "PS-X EXE load address 0x80018000 plus text size 0x2A000; absolute pointers in both overlays resolve within their raw image ranges from this base.",
+      "identity": {
+        "exe": "SLUS_011.91",
+        "volume_id": "TANDJ",
+        "resource_lba": 109,
+        "resource_entries": 199
+      },
+      "models": {
+        "m3d": {
+          "matrix_layout": "bone_major",
+          "matrix_bytes": 32,
+          "matrix_rotation_offset": 0,
+          "matrix_translation_offset": 20,
+          "matrix_translation_format": "int32"
+        },
+        "m3d_files": [
+          {
+            "path": "GRAPHICS\\GAME\\TMERGE1.M3D",
+            "key": "TMERGE1",
+            "actor_info": {
+              "label": "Tom Merge 1",
+              "vct": "TOM.VCT"
+            }
+          },
+          {
+            "path": "GRAPHICS\\GAME\\TMERGE2.M3D",
+            "key": "TMERGE2",
+            "actor_info": {
+              "label": "Tom Merge 2",
+              "vct": "TOM.VCT"
+            }
+          },
+          {
+            "path": "GRAPHICS\\GAME\\TOMVP.M3D",
+            "key": "TOMVP",
+            "actor_info": {
+              "label": "Tom VP",
+              "vct": "TOMVP.VCT"
+            }
+          },
+          {
+            "path": "GRAPHICS\\GAME\\JMERGE1.M3D",
+            "key": "JMERGE1",
+            "actor_info": {
+              "label": "Jerry Merge 1",
+              "vct": "JERRY.VCT"
+            }
+          },
+          {
+            "path": "GRAPHICS\\GAME\\JMERGE2.M3D",
+            "key": "JMERGE2",
+            "actor_info": {
+              "label": "Jerry Merge 2",
+              "vct": "JERRY.VCT"
+            }
+          },
+          {
+            "path": "GRAPHICS\\GAME\\SPIKE.M3D",
+            "key": "SPIKE",
+            "actor_info": {
+              "label": "Spike",
+              "vct": "SPIKE.VCT"
+            }
+          }
+        ]
+      }
+    }
+  },
+  "disc": {
+    "sector_raw_bytes": 2352,
+    "mode2_form1_user_offset": 24,
+    "mode2_form1_user_bytes": 2048,
+    "mode2_subheader_offset": 16,
+    "mode2_form2_stride_bytes": 2336,
+    "resource_container": "RESOURCE.RES",
+    "resource_table": {
+      "offset": 0,
+      "stride": 8
+    },
+    "exe_anchor": "FRONTEND.OVL\u0000",
+    "overlays": {
+      "frontend": {
+        "path": "FRONTEND.OVL"
+      },
+      "game": {
+        "path": "GAME.OVL"
+      }
+    }
+  },
+  "containers": {
+    "concat": {
+      "header_bytes": 8,
+      "fields": [
+        "uint32 payload_size",
+        "uint32 sum_u8_checksum"
+      ],
+      "padding_alignment": 64
+    }
+  },
+  "textures": {
+    "tpage_dir": "GRAPHICS\\GAME",
+    "tpage_range": [
+      8,
+      15
+    ],
+    "tpage_bytes": 32768,
+    "tpage_clut_bank": 15,
+    "vram_halfwords_wh": [
+      64,
+      256
+    ],
+    "coordinate_handedness": [
+      1,
+      -1,
+      -1
+    ]
+  },
+  "models": {
+    "vct_dir": "GRAPHICS\\GAME",
+    "m3d_containers": [
+      "GRAPHICS\\GAME\\CONJERRY.BIN",
+      "GRAPHICS\\GAME\\CONTOM.BIN",
+      "GRAPHICS\\GAME\\CONGAME.BIN"
+    ],
+    "s3d": {
+      "magic": ".S3D",
+      "header_ptrs": [
+        "VERT",
+        "FRMS",
+        "FT3 ",
+        "FT4 ",
+        "GT3 ",
+        "GT4 ",
+        "EXTS"
+      ],
+      "vert_stride": 8,
+      "vert_index_shift": 3,
+      "ft3": {
+        "stride": 16,
+        "uv_perm": [
+          1,
+          2,
+          0
+        ],
+        "clut_off": 10,
+        "tpage_off": 14,
+        "uv_offsets": [
+          [
+            6,
+            7
+          ],
+          [
+            8,
+            9
+          ],
+          [
+            12,
+            13
+          ]
+        ]
+      },
+      "ft4": {
+        "stride": 20,
+        "uv_perm": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "clut_off": 10,
+        "tpage_off": 14,
+        "uv_offsets": [
+          [
+            8,
+            9
+          ],
+          [
+            12,
+            13
+          ],
+          [
+            16,
+            17
+          ],
+          [
+            18,
+            19
+          ]
+        ]
+      },
+      "frms_animation": {
+        "magic": "FRMS",
+        "header_bytes": 12,
+        "frame_count_offset": 4,
+        "triangle_count_offset": 6,
+        "quad_count_offset": 8,
+        "reserved_count_offsets": [
+          7,
+          9
+        ],
+        "triangle_record_bytes": 12,
+        "quad_record_bytes": 14,
+        "triangle_poly_index_offset": 0,
+        "quad_poly_index_offset": 0,
+        "clut_offset": 2,
+        "page_offset": 4,
+        "triangle_uv_offset": 6,
+        "quad_uv_offset": 6,
+        "delta_bytes": 6,
+        "delta_clut_offset": 0,
+        "delta_page_offset": 2,
+        "delta_u_offset": 4,
+        "delta_v_offset": 5,
+        "section_alignment": 4,
+        "max_frames": 64
+      }
+    },
+    "m3d": {
+      "magic": ".M3D",
+      "header_ptrs": [
+        "VERT",
+        "VOFF",
+        "VPEM",
+        ".P3D",
+        "TRIS",
+        "QUAD",
+        "NUMF"
+      ],
+      "matrix_layout": "bone_major",
+      "matrix_bytes": 24,
+      "matrix_rotation_offset": 0,
+      "matrix_translation_offset": 18,
+      "matrix_translation_format": "int16",
+      "matrix_scale": 4096,
+      "primitive_color_scale": 128,
+      "playback": {
+        "frame_interval_ticks": 8,
+        "manual_fps_options": [
+          6.25,
+          7.4925,
+          12,
+          15,
+          20,
+          30
+        ]
+      },
+      "tris": {
+        "stride": 20,
+        "uv_perm": [
+          1,
+          2,
+          0
+        ],
+        "code_off": 11,
+        "clut_off": 14,
+        "tpage_off": 18,
+        "color_offsets": [
+          8,
+          9,
+          10
+        ],
+        "uv_offsets": [
+          [
+            6,
+            7
+          ],
+          [
+            12,
+            13
+          ],
+          [
+            16,
+            17
+          ]
+        ]
+      },
+      "quad": {
+        "stride": 24,
+        "uv_perm": [
+          0,
+          1,
+          3,
+          2
+        ],
+        "code_off": 11,
+        "clut_off": 14,
+        "tpage_off": 18,
+        "color_offsets": [
+          8,
+          9,
+          10
+        ],
+        "uv_offsets": [
+          [
+            12,
+            13
+          ],
+          [
+            16,
+            17
+          ],
+          [
+            20,
+            21
+          ],
+          [
+            22,
+            23
+          ]
+        ]
+      }
+    },
+    "vct": {
+      "magic": "CVT ",
+      "header_bytes": 8,
+      "record_bytes": 4,
+      "rgb_offsets": [
+        0,
+        1,
+        2
+      ],
+      "marker_offset": 3,
+      "max_entries": 4096,
+      "color_scale": 128
+    },
+    "actors": {
+      "CONJERRY_000": {
+        "label": "Jerry_000",
+        "vct": "JERRY.VCT",
+        "eyes_m3a": "JEYES.M3A",
+        "mouth_m3a": "JMOUTH.M3A",
+        "action_timeline_profile": "tom_jerry_usa",
+        "game_actor_type": 190
+      },
+      "CONJERRY_001": {
+        "label": "Jerry_001",
+        "vct": "JERRY.VCT",
+        "eyes_m3a": "JEYES.M3A",
+        "mouth_m3a": "JMOUTH.M3A",
+        "action_timeline_profile": "tom_jerry_usa",
+        "game_actor_type": 190
+      },
+      "CONTOM_000": {
+        "label": "Tom_000",
+        "vct": "TOM.VCT",
+        "eyes_m3a": "TEYES.M3A",
+        "mouth_m3a": "TMOUTH.M3A",
+        "action_timeline_profile": "tom_jerry_usa",
+        "game_actor_type": 189
+      },
+      "CONTOM_001": {
+        "label": "Tom_001",
+        "vct": "TOM.VCT",
+        "eyes_m3a": "TEYES.M3A",
+        "mouth_m3a": "TMOUTH.M3A",
+        "action_timeline_profile": "tom_jerry_usa",
+        "game_actor_type": 189
+      },
+      "CONTOM_002": {
+        "label": "TomVP_002",
+        "vct": "TOMVP.VCT"
+      },
+      "CONTOM_003": {
+        "label": "TomC_003",
+        "vct": "TOMC.VCT"
+      },
+      "CONGAME_000": {
+        "label": "Spike_203",
+        "vct": "SPIKE.VCT",
+        "eyes_m3a": "SPIKE.M3A"
+      },
+      "CONGAME_001": {
+        "label": "Toodles_205",
+        "vct": "TOODLES.VCT",
+        "eyes_m3a": "TOODLES.M3A"
+      },
+      "CONGAME_002": {
+        "label": "Quackers_206",
+        "vct": "QUACKERS.VCT"
+      },
+      "CONGAME_003": {
+        "label": "JackBox_207",
+        "vct": "JACKBOX.VCT"
+      },
+      "CONGAME_004": {
+        "label": "MechanoCat_208",
+        "vct": "MECHANO.VCT"
+      }
+    },
+    "action_timeline_profiles": {
+      "tom_jerry_usa": {
+        "region": "USA",
+        "source_overlay_vma": "0x8003BD28",
+        "linked_actor_offset": 368,
+        "default_preview_state": "without_linked_actor:1",
+        "selector": {
+          "without_linked_actor": [
+            {
+              "max": 0,
+              "action_id": 0
+            },
+            {
+              "min": 1,
+              "max": 100,
+              "action_id": 1
+            },
+            {
+              "min": 101,
+              "action_id": 3
+            }
+          ],
+          "with_linked_actor": [
+            {
+              "max": 0,
+              "action_id": 4
+            },
+            {
+              "min": 1,
+              "max": 100,
+              "action_id": 1
+            },
+            {
+              "min": 101,
+              "action_id": 6
+            }
+          ]
+        },
+        "actor_types": {
+          "189": {
+            "action_table_vma": "0x80066B5C",
+            "action_count": 54,
+            "actions": {
+              "0": {
+                "body_frame_start": 0,
+                "body_frame_end": 0
+              },
+              "1": {
+                "body_frame_start": 1,
+                "body_frame_end": 8,
+                "frame_step_ticks": 1
+              },
+              "3": {
+                "body_frame_start": 33,
+                "body_frame_end": 42,
+                "frame_step_ticks": 1
+              },
+              "4": {
+                "body_frame_start": 43,
+                "body_frame_end": 43
+              },
+              "6": {
+                "body_frame_start": 54,
+                "body_frame_end": 63,
+                "frame_step_ticks": 1
+              }
+            }
+          },
+          "190": {
+            "action_table_vma": "0x80066C34",
+            "action_count": 56,
+            "actions": {
+              "0": {
+                "body_frame_start": 0,
+                "body_frame_end": 0
+              },
+              "1": {
+                "body_frame_start": 1,
+                "body_frame_end": 8,
+                "frame_step_ticks": 1
+              },
+              "3": {
+                "body_frame_start": 33,
+                "body_frame_end": 42,
+                "frame_step_ticks": 1
+              },
+              "4": {
+                "body_frame_start": 43,
+                "body_frame_end": 43
+              },
+              "6": {
+                "body_frame_start": 54,
+                "body_frame_end": 63,
+                "frame_step_ticks": 1
+              }
+            }
+          }
+        }
+      },
+      "tom_jerry_eur": {
+        "region": "EUR",
+        "source_overlay_vma": "0x8003BD40",
+        "linked_actor_offset": 368,
+        "default_preview_state": "without_linked_actor:1",
+        "selector": {
+          "without_linked_actor": [
+            {
+              "max": 0,
+              "action_id": 0
+            },
+            {
+              "min": 1,
+              "max": 100,
+              "action_id": 1
+            },
+            {
+              "min": 101,
+              "action_id": 3
+            }
+          ],
+          "with_linked_actor": [
+            {
+              "max": 0,
+              "action_id": 4
+            },
+            {
+              "min": 1,
+              "max": 100,
+              "action_id": 1
+            },
+            {
+              "min": 101,
+              "action_id": 6
+            }
+          ]
+        },
+        "actor_types": {
+          "189": {
+            "action_table_vma": "0x80067A08",
+            "action_count": 54,
+            "actions": {
+              "0": {
+                "body_frame_start": 0,
+                "body_frame_end": 0
+              },
+              "1": {
+                "body_frame_start": 1,
+                "body_frame_end": 8,
+                "frame_step_ticks": 1
+              },
+              "3": {
+                "body_frame_start": 33,
+                "body_frame_end": 42,
+                "frame_step_ticks": 1
+              },
+              "4": {
+                "body_frame_start": 43,
+                "body_frame_end": 43
+              },
+              "6": {
+                "body_frame_start": 54,
+                "body_frame_end": 63,
+                "frame_step_ticks": 1
+              }
+            }
+          },
+          "190": {
+            "action_table_vma": "0x80067AE0",
+            "action_count": 56,
+            "actions": {
+              "0": {
+                "body_frame_start": 0,
+                "body_frame_end": 0
+              },
+              "1": {
+                "body_frame_start": 1,
+                "body_frame_end": 8,
+                "frame_step_ticks": 1
+              },
+              "3": {
+                "body_frame_start": 33,
+                "body_frame_end": 42,
+                "frame_step_ticks": 1
+              },
+              "4": {
+                "body_frame_start": 43,
+                "body_frame_end": 43
+              },
+              "6": {
+                "body_frame_start": 54,
+                "body_frame_end": 63,
+                "frame_step_ticks": 1
+              }
+            }
+          }
+        }
+      },
+      "tom_jerry_jp": {
+        "region": "JP",
+        "source_overlay_vma": "0x8004C418",
+        "linked_actor_offset": 368,
+        "default_preview_state": "without_linked_actor:1",
+        "selector": {
+          "without_linked_actor": [
+            {
+              "max": 0,
+              "action_id": 0
+            },
+            {
+              "min": 1,
+              "max": 100,
+              "action_id": 1
+            },
+            {
+              "min": 101,
+              "action_id": 3
+            }
+          ],
+          "with_linked_actor": [
+            {
+              "max": 0,
+              "action_id": 4
+            },
+            {
+              "min": 1,
+              "max": 100,
+              "action_id": 1
+            },
+            {
+              "min": 101,
+              "action_id": 6
+            }
+          ]
+        },
+        "actor_types": {
+          "189": {
+            "action_table_vma": "0x80075A30",
+            "action_count": 54,
+            "actions": {
+              "0": {
+                "body_frame_start": 0,
+                "body_frame_end": 0
+              },
+              "1": {
+                "body_frame_start": 1,
+                "body_frame_end": 8,
+                "frame_step_ticks": 1
+              },
+              "3": {
+                "body_frame_start": 33,
+                "body_frame_end": 42,
+                "frame_step_ticks": 1
+              },
+              "4": {
+                "body_frame_start": 43,
+                "body_frame_end": 43
+              },
+              "6": {
+                "body_frame_start": 54,
+                "body_frame_end": 63,
+                "frame_step_ticks": 1
+              }
+            }
+          },
+          "190": {
+            "action_table_vma": "0x80075B08",
+            "action_count": 56,
+            "actions": {
+              "0": {
+                "body_frame_start": 0,
+                "body_frame_end": 0
+              },
+              "1": {
+                "body_frame_start": 1,
+                "body_frame_end": 8,
+                "frame_step_ticks": 1
+              },
+              "3": {
+                "body_frame_start": 33,
+                "body_frame_end": 42,
+                "frame_step_ticks": 1
+              },
+              "4": {
+                "body_frame_start": 43,
+                "body_frame_end": 43
+              },
+              "6": {
+                "body_frame_start": 54,
+                "body_frame_end": 63,
+                "frame_step_ticks": 1
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "m3a": {
+    "dir": "GRAPHICS\\GAME",
+    "magic": "FRMS",
+    "tri_base_bytes": 12,
+    "quad_base_bytes": 14,
+    "delta_bytes": 6,
+    "delta_mode": "u8_wrap_add",
+    "expression_tables": {
+      "Tom": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "Jerry": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ]
+      ],
+      "Spike": [
+        [
+          0,
+          255
+        ],
+        [
+          1,
+          255
+        ],
+        [
+          2,
+          255
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "Toodles": [
+        [
+          0,
+          255
+        ],
+        [
+          1,
+          255
+        ],
+        [
+          2,
+          255
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    }
+  },
+  "sprites": {
+    "entry_bytes": 16,
+    "bpp_flag_f0": {
+      "0": 4,
+      "1": 8,
+      "2": "skip"
+    },
+    "atlases": {
+      "ONE512": {
+        "bot": "GRAPHICS\\GAME\\ONE512.BOT",
+        "inf": "GRAPHICS\\GAME\\ONE.INF",
+        "vram_origin": [
+          512,
+          256
+        ],
+        "vram_wh": [
+          512,
+          256
+        ]
+      },
+      "FEONE": {
+        "bot": "GRAPHICS\\FRONTEND\\FEONE.BOT",
+        "inf": "GRAPHICS\\FRONTEND\\FEONE.INF",
+        "vram_origin": [
+          320,
+          256
+        ],
+        "vram_wh": [
+          704,
+          256
+        ]
+      }
+    }
+  },
+  "levels": {
+    "wec_standard": {
+      "room_header_bytes": 20,
+      "prop_stride_bytes": 12,
+      "nav_cell_bytes": 8,
+      "portal_entry_bytes": 8,
+      "portal_format": "<HHhh"
+    },
+    "no_portal_files": [
+      "ALLROOMS.WEC"
+    ],
+    "wec_allrooms": {
+      "room_header_bytes": 18,
+      "prop_stride_bytes": 10,
+      "has_portals": false
+    },
+    "aliases": {
+      "ALLEY": "ALLEY06",
+      "BATHROOM": "BATHRM07",
+      "BASEMENT": "BASEMT06",
+      "KITCHEN": "KITCHN01",
+      "GARDEN": "GARDEN04",
+      "GAMEROOM": "GAMERM02",
+      "FRIDGE": "FRIMAIN",
+      "MATRESS": "KMATRESS",
+      "TRUNKC": "TRUNKCLO",
+      "LONGUNIT": "UNITS01"
+    }
+  },
+  "audio": {
+    "sfx": {
+      "magic": "SFXCSGD",
+      "default_pitch_hz": 11025,
+      "spu_block_bytes": 16,
+      "end_flag": 1
+    },
+    "xa": {
+      "path": "AUDIO\\GAME\\MUSIC1.XAR",
+      "sample_rate": 37800,
+      "channels": 2,
+      "form2_stride": 2336
+    }
+  },
+  "ui_and_video": {
+    "tim_containers": [
+      "GRAPHICS\\FRONTEND\\BKBIN1P.BIN",
+      "GRAPHICS\\FRONTEND\\BKBIN2P.BIN",
+      "GRAPHICS\\FRONTEND\\CONLOAD.BIN"
+    ],
+    "bs_magic": "0x3800",
+    "bs_version": 2,
+    "bs_containers": [
+      "GRAPHICS\\FRONTEND\\CONMENU.BIN",
+      "GRAPHICS\\FRONTEND\\CONSCR.BIN",
+      "GRAPHICS\\FRONTEND\\CRED.BIN"
+    ],
+    "bs_files": [
+      "GRAPHICS\\FRONTEND\\BOOK2.BS"
+    ],
+    "bs_candidates": [
+      [
+        640,
+        480
+      ],
+      [
+        512,
+        480
+      ],
+      [
+        320,
+        240
+      ],
+      [
+        256,
+        256
+      ],
+      [
+        640,
+        240
+      ],
+      [
+        512,
+        240
+      ]
+    ],
+    "embedded_tims": [
+      {
+        "path": "GRAPHICS\\FRONTEND\\CONSCR.BIN",
+        "offset": "0xB79C",
+        "name": "CONSCR_004_HIDDEN.TIM",
+        "signature_hex": "1000000002000000"
+      }
+    ],
+    "video_fps": 15,
+    "videos": [
+      "FILMS\\PALROAR.STR",
+      "FILMS\\ROAR.STR"
+    ],
+    "demo_input": {
+      "path": "DEMOLOOP\\DEMO1.TXT",
+      "frame_bytes": 6,
+      "fields": [
+        "uint16 buttons",
+        "uint8 rx",
+        "uint8 ry",
+        "uint8 lx",
+        "uint8 ly"
+      ]
+    }
+  }
+}

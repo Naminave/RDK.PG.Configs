@@ -1,0 +1,501 @@
+{
+  "schema": "rdk-playground-config/v1",
+  "schema_version": 2,
+  "game_id": "tom_and_jerry_house_trap",
+  "title": "Tom and Jerry in House Trap (PS1)",
+  "platform": "psx",
+  "parser_id": "psx-warthog",
+  "runtime": "js-esm",
+  "description": "Declarative PS1 asset inspection profile for Tom and Jerry in House Trap (.S3D, .M3D, .M3A, .WEC, .TIM/.RAW, SFX and XA audio).",
+  "developer": "Warthog Games",
+  "publisher": "NewKidCo",
+  "version": "2.0.1",
+  "tags": [
+    "psx",
+    "ps1",
+    "warthog",
+    "3d",
+    "s3d",
+    "m3d",
+    "xa",
+    "adpcm"
+  ],
+  "embed_defaults": {
+    "backgroundMode": "opaque",
+    "renderer": "webgl2",
+    "pip": false,
+    "ui": "full"
+  },
+  "integrity": {
+    "algorithm": "sha256"
+  },
+  "sources": [
+    {
+      "id": "Resources",
+      "label": "Resources",
+      "kind": "resource_container",
+      "entry": "RESOURCE.RES"
+    }
+  ],
+  "regions": {
+    "USA": {
+      "exe": "SLUS_011.91",
+      "resource_lba": 23,
+      "resource_entries": 239
+    },
+    "EUR": {
+      "exe": "SLES_031.81",
+      "resource_lba": 23,
+      "resource_entries": 239
+    }
+  },
+  "disc": {
+    "sector_raw_bytes": 2352,
+    "mode2_form1_user_offset": 24,
+    "mode2_form1_user_bytes": 2048,
+    "mode2_subheader_offset": 16,
+    "mode2_form2_stride_bytes": 2336,
+    "resource_container": "RESOURCE.RES",
+    "exe_anchor": "FRONTEND.OVL\u0000",
+    "overlays": {
+      "vma": "0x8003BD28",
+      "frontend": {
+        "path": "FRONTEND.OVL",
+        "code_start": "0x135C",
+        "entry_vma": "0x8003D084"
+      },
+      "game": {
+        "path": "GAME.OVL",
+        "code_start": "0xA6C",
+        "entry_vma": "0x8003C794"
+      }
+    }
+  },
+  "containers": {
+    "concat": {
+      "header_bytes": 8,
+      "fields": [
+        "uint32 payload_size",
+        "uint32 sum_u8_checksum"
+      ],
+      "padding_alignment": 64
+    }
+  },
+  "textures": {
+    "tpage_range": [
+      8,
+      15
+    ],
+    "tpage_bytes": 32768,
+    "tpage_clut_bank": 15,
+    "vram_halfwords_wh": [
+      64,
+      256
+    ],
+    "coordinate_handedness": [
+      1,
+      -1,
+      -1
+    ]
+  },
+  "models": {
+    "m3d_containers": [
+      "GRAPHICS\\GAME\\CONJERRY.BIN",
+      "GRAPHICS\\GAME\\CONTOM.BIN",
+      "GRAPHICS\\GAME\\CONGAME.BIN"
+    ],
+    "s3d": {
+      "magic": ".S3D",
+      "header_ptrs": [
+        "VERT",
+        "FRMS",
+        "FT3 ",
+        "FT4 ",
+        "GT3 ",
+        "GT4 ",
+        "EXTS"
+      ],
+      "vert_stride": 8,
+      "vert_index_shift": 3,
+      "ft3": {
+        "stride": 16,
+        "uv_perm": [
+          1,
+          2,
+          0
+        ],
+        "clut_off": 10,
+        "tpage_off": 14,
+        "uv_offsets": [
+          [
+            6,
+            7
+          ],
+          [
+            8,
+            9
+          ],
+          [
+            12,
+            13
+          ]
+        ]
+      },
+      "ft4": {
+        "stride": 20,
+        "uv_perm": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "clut_off": 10,
+        "tpage_off": 14,
+        "uv_offsets": [
+          [
+            8,
+            9
+          ],
+          [
+            12,
+            13
+          ],
+          [
+            16,
+            17
+          ],
+          [
+            18,
+            19
+          ]
+        ]
+      }
+    },
+    "m3d": {
+      "magic": ".M3D",
+      "header_ptrs": [
+        "VERT",
+        "VOFF",
+        "VPEM",
+        ".P3D",
+        "TRIS",
+        "QUAD",
+        "NUMF"
+      ],
+      "matrix_layout": "bone_major",
+      "matrix_bytes": 24,
+      "matrix_scale": 4096,
+      "tris": {
+        "stride": 20,
+        "uv_perm": [
+          1,
+          2,
+          0
+        ],
+        "code_off": 11,
+        "clut_off": 14,
+        "tpage_off": 18,
+        "uv_offsets": [
+          [
+            6,
+            7
+          ],
+          [
+            12,
+            13
+          ],
+          [
+            16,
+            17
+          ]
+        ]
+      },
+      "quad": {
+        "stride": 24,
+        "uv_perm": [
+          0,
+          1,
+          3,
+          2
+        ],
+        "code_off": 11,
+        "clut_off": 14,
+        "tpage_off": 18,
+        "uv_offsets": [
+          [
+            12,
+            13
+          ],
+          [
+            16,
+            17
+          ],
+          [
+            20,
+            21
+          ],
+          [
+            22,
+            23
+          ]
+        ]
+      }
+    },
+    "actors": {
+      "CONJERRY_000": {
+        "label": "Jerry_000",
+        "vct": "JERRY.VCT",
+        "eyes_m3a": "JEYES.M3A",
+        "mouth_m3a": "JMOUTH.M3A"
+      },
+      "CONJERRY_001": {
+        "label": "Jerry_001",
+        "vct": "JERRY.VCT",
+        "eyes_m3a": "JEYES.M3A",
+        "mouth_m3a": "JMOUTH.M3A"
+      },
+      "CONTOM_000": {
+        "label": "Tom_000",
+        "vct": "TOM.VCT",
+        "eyes_m3a": "TEYES.M3A",
+        "mouth_m3a": "TMOUTH.M3A"
+      },
+      "CONTOM_001": {
+        "label": "Tom_001",
+        "vct": "TOM.VCT",
+        "eyes_m3a": "TEYES.M3A",
+        "mouth_m3a": "TMOUTH.M3A"
+      },
+      "CONTOM_002": {
+        "label": "TomVP_002",
+        "vct": "TOMVP.VCT"
+      },
+      "CONTOM_003": {
+        "label": "TomC_003",
+        "vct": "TOMC.VCT"
+      },
+      "CONGAME_000": {
+        "label": "Spike_203",
+        "vct": "SPIKE.VCT",
+        "eyes_m3a": "SPIKE.M3A"
+      },
+      "CONGAME_001": {
+        "label": "Toodles_205",
+        "vct": "TOODLES.VCT",
+        "eyes_m3a": "TOODLES.M3A"
+      },
+      "CONGAME_002": {
+        "label": "Quackers_206",
+        "vct": "QUACKERS.VCT"
+      },
+      "CONGAME_003": {
+        "label": "JackBox_207",
+        "vct": "JACKBOX.VCT"
+      },
+      "CONGAME_004": {
+        "label": "MechanoCat_208",
+        "vct": "MECHANO.VCT"
+      }
+    }
+  },
+  "m3a": {
+    "magic": "FRMS",
+    "tri_base_bytes": 12,
+    "quad_base_bytes": 14,
+    "delta_bytes": 6,
+    "delta_mode": "u8_wrap_add",
+    "expression_tables": {
+      "Tom": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "Jerry": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ]
+      ],
+      "Spike": [
+        [
+          0,
+          255
+        ],
+        [
+          1,
+          255
+        ],
+        [
+          2,
+          255
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "Toodles": [
+        [
+          0,
+          255
+        ],
+        [
+          1,
+          255
+        ],
+        [
+          2,
+          255
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    }
+  },
+  "sprites": {
+    "entry_bytes": 16,
+    "bpp_flag_f0": {
+      "0": 4,
+      "1": 8,
+      "2": "skip"
+    },
+    "atlases": {
+      "ONE512": {
+        "bot": "GRAPHICS\\GAME\\ONE512.BOT",
+        "inf": "GRAPHICS\\GAME\\ONE.INF",
+        "vram_origin": [
+          512,
+          256
+        ],
+        "vram_wh": [
+          512,
+          256
+        ]
+      },
+      "FEONE": {
+        "bot": "GRAPHICS\\FRONTEND\\FEONE.BOT",
+        "inf": "GRAPHICS\\FRONTEND\\FEONE.INF",
+        "vram_origin": [
+          320,
+          256
+        ],
+        "vram_wh": [
+          704,
+          256
+        ]
+      }
+    }
+  },
+  "levels": {
+    "wec_standard": {
+      "room_header_bytes": 20,
+      "prop_stride_bytes": 12,
+      "nav_cell_bytes": 8,
+      "portal_entry_bytes": 8,
+      "portal_format": "<HHhh"
+    },
+    "wec_allrooms": {
+      "room_header_bytes": 18,
+      "prop_stride_bytes": 10,
+      "has_portals": false
+    },
+    "aliases": {
+      "ALLEY": "ALLEY06",
+      "BATHROOM": "BATHRM07",
+      "BASEMENT": "BASEMT06",
+      "KITCHEN": "KITCHN01",
+      "GARDEN": "GARDEN04",
+      "GAMEROOM": "GAMERM02",
+      "FRIDGE": "FRIMAIN",
+      "MATRESS": "KMATRESS",
+      "TRUNKC": "TRUNKCLO",
+      "LONGUNIT": "UNITS01"
+    }
+  },
+  "audio": {
+    "sfx": {
+      "magic": "SFXCSGD",
+      "default_pitch_hz": 11025,
+      "spu_block_bytes": 16,
+      "end_flag": 1
+    },
+    "xa": {
+      "path": "AUDIO\\GAME\\MUSIC1.XAR",
+      "sample_rate": 37800,
+      "channels": 2,
+      "form2_stride": 2336
+    }
+  },
+  "ui_and_video": {
+    "tim_containers": [
+      "GRAPHICS\\FRONTEND\\BKBIN1P.BIN",
+      "GRAPHICS\\FRONTEND\\BKBIN2P.BIN",
+      "GRAPHICS\\FRONTEND\\CONLOAD.BIN"
+    ],
+    "bs_magic": "0x3800",
+    "bs_version": 2,
+    "conscr_004_embedded_tim_offset": "0xB79C",
+    "videos": [
+      "FILMS\\PALROAR.STR",
+      "FILMS\\ROAR.STR"
+    ],
+    "demo_input": {
+      "path": "DEMOLOOP\\DEMO1.TXT",
+      "frame_bytes": 6,
+      "fields": [
+        "uint16 buttons",
+        "uint8 rx",
+        "uint8 ry",
+        "uint8 lx",
+        "uint8 ly"
+      ]
+    }
+  }
+}

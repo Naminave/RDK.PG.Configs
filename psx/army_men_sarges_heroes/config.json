@@ -1,0 +1,140 @@
+{
+  "schema": "rdk-playground-config/v3",
+  "schema_version": 3,
+  "game_id": "army_men_sarges_heroes",
+  "title": "Army Men: Sarge's Heroes (PS1)",
+  "platform": "psx",
+  "parser_id": "psx-3do",
+  "experimental": true,
+  "runtime": "js-esm",
+  "compatibility": {
+    "parser_api_version": 1,
+    "playground_api_version": 2
+  },
+  "version": "2.0.0",
+  "description": "Experimental 3DO ISO-tree PS1 profile for Army Men: Sarge's Heroes (.TEX 3HEX, .MDL/.CDL 3MDL/AMDL with bone tail, .MAP 256x256 heightfield terrain with D4 rotation, .KAS 3KAS animation, .TIM/.STR/.XA).",
+  "developer": "3DO",
+  "publisher": "3DO",
+  "engine": {
+    "id": "3do-army-men-psx",
+    "name": "3DO Army Men PSX Engine",
+    "vendor": "3DO",
+    "kind": "engine-proprietary"
+  },
+  "middleware": [
+    "psx-3do"
+  ],
+  "tags": [
+    "psx",
+    "ps1",
+    "3do",
+    "iso_tree",
+    "3hex",
+    "3mdl",
+    "amdl",
+    "experimental"
+  ],
+  "disc": {
+    "layout": "iso_tree",
+    "sector_raw_bytes": 2352,
+    "mode2_form1_user_offset": 24,
+    "mode2_form1_user_bytes": 2048,
+    "mode2_subheader_offset": 16,
+    "mode2_form2_stride_bytes": 2336,
+    "extract_loose_files": false,
+    "executables": [
+      "SLUS_009.14",
+      "SARGE.EXE",
+      "AMAADEMO.EXE"
+    ]
+  },
+  "regions": {
+    "USA": {
+      "exe": "SLUS_009.14",
+      "volume_id": "AM_SARGE",
+      "serial": "SLUS-00914",
+      "disc_size_bytes": 700672560,
+      "redump_sha1": "F75104DE0EDA3FD84A506049441F8789D80DF449"
+    }
+  },
+  "formats": {
+    "tex_3hex": {
+      "extension": ".TEX",
+      "magic": "3HEX",
+      "header_bytes": 8,
+      "entry_header_bytes": 16,
+      "bpp_modes": {
+        "0": {
+          "bpp": 4,
+          "clut_hash_bytes": 4,
+          "clut_bytes": 32
+        },
+        "1": {
+          "bpp": 8,
+          "clut_hash_bytes": 4,
+          "clut_bytes": 512
+        },
+        "2": {
+          "bpp": 16,
+          "clut_hash_bytes": 0,
+          "clut_bytes": 0
+        }
+      },
+      "optional_trailing_table_bytes_per_entry": 32,
+      "transparency_rule": "(word & 0x7FFF) === 0"
+    },
+    "mdl_3mdl": {
+      "extensions": [
+        ".MDL",
+        ".CDL"
+      ],
+      "magics": [
+        "3MDL",
+        "AMDL"
+      ],
+      "header_bytes": 24,
+      "vertex_stride_bytes": 8,
+      "notes": "24B header + n_verts*8B vertices + PS1 command stream; AMDL appends 16B hdr + align4(n_bones) parents + n_bones*32B MATRIX; optional 3CDL tail; 0x50=(v3,v0), 0x54=(v3,v1)."
+    },
+    "kas_3kas": {
+      "extension": ".KAS",
+      "magic": "3KAS",
+      "version": 3,
+      "header_bytes": 16,
+      "flags_key_bytes": {
+        "0x00": 4,
+        "0x10": 8
+      },
+      "notes": "16B header (magic, u32 version=3, u32 duration, u8 flags, u8 num_tracks, u16 track_data_offset); each track starts with u16 key_count and advances align4(key_count * (key_bytes + 2)). Verified 256/256 exact EOF on disc."
+    },
+    "map_terrain": {
+      "extension": ".MAP",
+      "size_bytes": 262144,
+      "grid": [
+        256,
+        256
+      ],
+      "cell_bytes": 4,
+      "bitfields": {
+        "tile_index": "bits 0-5 (cell & 0x3f)",
+        "height": "signed 10-bit in bits 6-15 (((cell & 0xffc0) << 16 >> 16) >> 6)",
+        "color_shading_channels": "PS1 ABGR1555 in bits 16-30: R=16-20, G=21-25, B=26-30 (verified in SARGE.EXE func_8008D4DC); 3-bit D4 UV rotation selector (SARGE.EXE 0x8008D3DC)"
+      }
+    }
+  },
+  "bonus_demo_amaa": {
+    "executable": "AMAADEMO.EXE",
+    "note": "Bundled playable demo of Army Men: Air Attack (1999 The 3DO Company). Not used by retail SARGE.EXE.",
+    "formats": {
+      "pak": {
+        "extension": ".PAK",
+        "entry_stride_bytes": 52,
+        "payload_offset": 16388,
+        "files": [
+          "AMAA/PAK/SHELL.PAK",
+          "AMAA/PAK/BACK3.PAK"
+        ]
+      }
+    }
+  }
+}

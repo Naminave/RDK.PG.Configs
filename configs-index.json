@@ -1,0 +1,1064 @@
+{
+  "schema": "rdk-playground-configs-index/v1",
+  "schema_version": 3,
+  "version": "2.1.7",
+  "generated_at": "2027-01-01T20:18:09.115Z",
+  "parsers_base_url": "https://naminave.github.io/RDK.PG.Modules",
+  "games": [
+    {
+      "game_id": "army_men_sarges_heroes",
+      "title": "Army Men: Sarge's Heroes (PS1)",
+      "platform": "psx",
+      "parser_id": "psx-3do",
+      "parser_url": "https://naminave.github.io/RDK.PG.Modules/psx/engines/3do/index.js",
+      "compatibility": {
+        "parser_api_version": 1,
+        "playground_api_version": 2
+      },
+      "schema_version": 3,
+      "runtime": "js-esm",
+      "description": "Experimental 3DO ISO-tree PS1 profile for Army Men: Sarge's Heroes (.TEX 3HEX, .MDL/.CDL 3MDL/AMDL with bone tail, .MAP 256x256 heightfield terrain with D4 rotation, .KAS 3KAS animation, .TIM/.STR/.XA).",
+      "developer": "3DO",
+      "publisher": "3DO",
+      "engine": {
+        "id": "3do-army-men-psx",
+        "name": "3DO Army Men PSX Engine",
+        "vendor": "3DO",
+        "kind": "engine-proprietary"
+      },
+      "middleware": [
+        "psx-3do"
+      ],
+      "version": "2.0.0",
+      "experimental": true,
+      "tags": [
+        "psx",
+        "ps1",
+        "3do",
+        "iso_tree",
+        "3hex",
+        "3mdl",
+        "amdl",
+        "experimental"
+      ],
+      "integrity": {
+        "algorithm": "sha256",
+        "config_sha256": "a39dce4888529b08136760258a8344eefad5c9fc0bab9b8cc8bbb012d39130e1"
+      },
+      "config_path": "./psx/army_men_sarges_heroes/config.json",
+      "readme_path": "./psx/army_men_sarges_heroes/README.md",
+      "regions": {
+        "USA": "SLUS_009.14"
+      },
+      "revisions": [
+        {
+          "version": "2.0.0",
+          "parser_id": "psx-3do",
+          "schema_version": 3,
+          "compatibility": {
+            "parser_api_version": 1,
+            "playground_api_version": 2
+          },
+          "config_path": "./psx/army_men_sarges_heroes/revisions/2.0.0/config.json",
+          "integrity": {
+            "algorithm": "sha256",
+            "config_sha256": "a39dce4888529b08136760258a8344eefad5c9fc0bab9b8cc8bbb012d39130e1"
+          }
+        }
+      ],
+      "compatible_revisions": [
+        {
+          "version": "2.0.0",
+          "config_sha256": "a39dce4888529b08136760258a8344eefad5c9fc0bab9b8cc8bbb012d39130e1",
+          "parser_id": "psx-3do",
+          "parser_version": "2.0.2",
+          "parser_sha256": "e40471fae85b07aa9f0a9e7a5807f5f5668c13a93f308542e5a908caf8be80dc",
+          "parser_api_version": 1,
+          "playground_version": "2.2.17",
+          "playground_api_version": 2,
+          "compatibility_source": "declared",
+          "check": "config-schema+parser-canMount"
+        }
+      ]
+    },
+    {
+      "game_id": "chrono_trigger",
+      "title": "Chrono Trigger (PS1)",
+      "platform": "psx",
+      "parser_id": "psx-square",
+      "parser_url": "https://naminave.github.io/RDK.PG.Modules/psx/engines/square/index.js",
+      "compatibility": {
+        "parser_api_version": 1,
+        "playground_api_version": 2
+      },
+      "schema_version": 3,
+      "runtime": "js-esm",
+      "description": "Experimental Square/TOSE ISO-tree PS1 profile for Chrono Trigger (Final Fantasy Chronicles USA Beta 2001-05-19): standalone .TIM (25), sector-aligned TIM packs, 2-level MAP_TIM.BIN container, .STR FMVs/SFX (21), SNTp/CROSSE/CHRONO.VB audio banks (credits mention Minoru Akao; 0 AKAO binary headers), and embedded 4MB SNES HiROM (ROM.BIN).",
+      "developer": "TOSE",
+      "publisher": "Square",
+      "engine": {
+        "id": "square-psx",
+        "name": "Square / TOSE PSX Port Engine",
+        "vendor": "Square",
+        "kind": "engine-middleware"
+      },
+      "middleware": [
+        "psx-square"
+      ],
+      "version": "2.0.0",
+      "experimental": true,
+      "tags": [
+        "psx",
+        "ps1",
+        "square",
+        "tose",
+        "iso_tree",
+        "tim",
+        "str",
+        "sntp",
+        "experimental"
+      ],
+      "integrity": {
+        "algorithm": "sha256",
+        "config_sha256": "2458fd83c98b2f504876b72526308f64a42099b4ebafd64d7e23a560104066a7"
+      },
+      "config_path": "./psx/chrono_trigger/config.json",
+      "readme_path": "./psx/chrono_trigger/README.md",
+      "regions": {
+        "USA": "SLUS_013.63"
+      },
+      "revisions": [
+        {
+          "version": "2.0.0",
+          "parser_id": "psx-square",
+          "schema_version": 3,
+          "compatibility": {
+            "parser_api_version": 1,
+            "playground_api_version": 2
+          },
+          "config_path": "./psx/chrono_trigger/revisions/2.0.0/config.json",
+          "integrity": {
+            "algorithm": "sha256",
+            "config_sha256": "2458fd83c98b2f504876b72526308f64a42099b4ebafd64d7e23a560104066a7"
+          }
+        }
+      ],
+      "compatible_revisions": [
+        {
+          "version": "2.0.0",
+          "config_sha256": "2458fd83c98b2f504876b72526308f64a42099b4ebafd64d7e23a560104066a7",
+          "parser_id": "psx-square",
+          "parser_version": "2.0.2",
+          "parser_sha256": "e168cb1b8a7509ce3877109406ed284cf9f74c1babe16791e54f6eb5220419d0",
+          "parser_api_version": 1,
+          "playground_version": "2.2.17",
+          "playground_api_version": 2,
+          "compatibility_source": "declared",
+          "check": "config-schema+parser-canMount"
+        }
+      ]
+    },
+    {
+      "game_id": "la_ultima_niebla",
+      "title": "La Última Niebla (PLOTBook Reference)",
+      "platform": "plotsuite",
+      "parser_id": "plotsuite-universal",
+      "parser_url": "https://naminave.github.io/RDK.PG.Modules/plotsuite/index.js",
+      "compatibility": {
+        "parser_api_version": 1,
+        "playground_api_version": 2
+      },
+      "schema_version": 3,
+      "runtime": "js-esm",
+      "description": "Declarative PLOTSuite V3 profile for PLOTBook demo works ('La Última Niebla' / UniversalTranscriptDB 1.0 & PlotHeadlessSnapshot 1.0).",
+      "developer": "PLOTSuite",
+      "publisher": "RDK Hub",
+      "engine": {
+        "id": "plotsuite-book",
+        "name": "PLOTBook Headless Engine",
+        "vendor": "PLOTSuite",
+        "kind": "editorial-runtime"
+      },
+      "middleware": [
+        "plotsuite-universal"
+      ],
+      "author": "Editorial Demo",
+      "version": "2.0.1",
+      "experimental_ui": true,
+      "tags": [
+        "plotsuite",
+        "plotbook",
+        "v3",
+        "teleprompter",
+        "reader",
+        "themes",
+        "mermaid"
+      ],
+      "embed_defaults": {
+        "backgroundMode": "opaque",
+        "type": "reader",
+        "ui": "minimal",
+        "teleprompterWpm": 140
+      },
+      "editions": {
+        "SNAPSHOT": {
+          "label": "Headless Snapshot 1.0",
+          "entry": "la_ultima_niebla.plotbook.json",
+          "locale": "es",
+          "format": "PlotHeadlessSnapshot/1.0"
+        },
+        "TRANSCRIPT": {
+          "label": "Universal Transcript DB 1.0",
+          "entry": "la_ultima_niebla.plottranscript.json",
+          "locale": "es",
+          "format": "UniversalTranscriptDB/1.0"
+        }
+      },
+      "plotsuite": {
+        "snapshot_schema": "PlotHeadlessSnapshot/1.0",
+        "transcript_db_version": "1.0",
+        "default_theme": "pastel-atelier",
+        "supports_themes": true,
+        "supports_teleprompter": true,
+        "supports_reader": true,
+        "supports_mermaid": true,
+        "supports_highlights": true,
+        "supports_commentary": true,
+        "supports_gates": true,
+        "teleprompter_wpm_default": 140,
+        "file_extensions": [
+          ".plotbook.json",
+          ".plottranscript.json",
+          ".plottheme.json",
+          ".json"
+        ]
+      },
+      "cli": {
+        "supports_headless_session": true,
+        "list_method": "listUnifiedAssets",
+        "export_method": "exportAsset",
+        "default_export_format": "json",
+        "supported_formats": [
+          "json",
+          "md"
+        ]
+      },
+      "integrity": {
+        "algorithm": "sha256",
+        "config_sha256": "da82b2a0e9079b14e72c1a72a9224235084c5981ff7a1839441cf1c7f5a6348d"
+      },
+      "config_path": "./plotsuite/la_ultima_niebla/config.json",
+      "readme_path": "./plotsuite/la_ultima_niebla/README.md",
+      "regions": {},
+      "revisions": [
+        {
+          "version": "2.0.0",
+          "parser_id": "plotsuite-universal",
+          "schema_version": 3,
+          "compatibility": {
+            "parser_api_version": 1,
+            "playground_api_version": 2
+          },
+          "config_path": "./plotsuite/la_ultima_niebla/revisions/2.0.0/config.json",
+          "integrity": {
+            "algorithm": "sha256",
+            "config_sha256": "ea4e0e0c2b49076b694addd3f1e418e3756cfe8848d32c02c30f9b82581ca537"
+          }
+        },
+        {
+          "version": "2.0.1",
+          "parser_id": "plotsuite-universal",
+          "schema_version": 3,
+          "compatibility": {
+            "parser_api_version": 1,
+            "playground_api_version": 2
+          },
+          "config_path": "./plotsuite/la_ultima_niebla/revisions/2.0.1/config.json",
+          "integrity": {
+            "algorithm": "sha256",
+            "config_sha256": "da82b2a0e9079b14e72c1a72a9224235084c5981ff7a1839441cf1c7f5a6348d"
+          }
+        }
+      ],
+      "compatible_revisions": [
+        {
+          "version": "2.0.1",
+          "config_sha256": "da82b2a0e9079b14e72c1a72a9224235084c5981ff7a1839441cf1c7f5a6348d",
+          "parser_id": "plotsuite-universal",
+          "parser_version": "2.0.2",
+          "parser_sha256": "8e0001197bbcf28a97b94933506ef4c8806e7d47c79db575ac50f44a24ac8e0f",
+          "parser_api_version": 1,
+          "playground_version": "2.2.17",
+          "playground_api_version": 2,
+          "compatibility_source": "declared",
+          "check": "config-schema+parser-canMount"
+        }
+      ]
+    },
+    {
+      "game_id": "pepsiman",
+      "title": "Pepsiman: The Running Hero (PS1)",
+      "platform": "psx",
+      "parser_id": "psx-kid",
+      "parser_url": "https://naminave.github.io/RDK.PG.Modules/psx/engines/kid/index.js",
+      "compatibility": {
+        "parser_api_version": 1,
+        "playground_api_version": 2
+      },
+      "schema_version": 3,
+      "runtime": "js-esm",
+      "description": "Experimental KID PsyQ + CDDATA TOC-16 PS1 profile for Pepsiman (Japan, SLPS-01762): 46/144 TOC-16 containers (2,170 TIM, 134 SEQ, 54 TOD, 9 VH/VB pBAV, 2 TMD, 1 PIC), CDEXEC MIPS overlays at 0x800F0000 (1004..1009), and 6 MDEC BS v2 .STR FMVs.",
+      "developer": "KID",
+      "publisher": "KID",
+      "engine": {
+        "id": "kid-psx",
+        "name": "KID PSX Engine (PsyQ + CDDATA TOC-16)",
+        "vendor": "KID",
+        "kind": "engine-proprietary"
+      },
+      "middleware": [
+        "psx-kid"
+      ],
+      "version": "2.0.0",
+      "experimental": true,
+      "tags": [
+        "psx",
+        "ps1",
+        "kid",
+        "psyq",
+        "cddata",
+        "toc16",
+        "tim",
+        "str",
+        "experimental"
+      ],
+      "integrity": {
+        "algorithm": "sha256",
+        "config_sha256": "3e3da1e961568fc59941ff871ca54779583df649d06be6cd89b849d296e419a1"
+      },
+      "config_path": "./psx/pepsiman/config.json",
+      "readme_path": "./psx/pepsiman/README.md",
+      "regions": {
+        "JP": "SLPS_017.62"
+      },
+      "revisions": [
+        {
+          "version": "2.0.0",
+          "parser_id": "psx-kid",
+          "schema_version": 3,
+          "compatibility": {
+            "parser_api_version": 1,
+            "playground_api_version": 2
+          },
+          "config_path": "./psx/pepsiman/revisions/2.0.0/config.json",
+          "integrity": {
+            "algorithm": "sha256",
+            "config_sha256": "3e3da1e961568fc59941ff871ca54779583df649d06be6cd89b849d296e419a1"
+          }
+        }
+      ],
+      "compatible_revisions": [
+        {
+          "version": "2.0.0",
+          "config_sha256": "3e3da1e961568fc59941ff871ca54779583df649d06be6cd89b849d296e419a1",
+          "parser_id": "psx-kid",
+          "parser_version": "2.0.2",
+          "parser_sha256": "a8d18c02f2e07d63a3ec8513bee85e2754ac4b61e035f69e65d9358223019d94",
+          "parser_api_version": 1,
+          "playground_version": "2.2.17",
+          "playground_api_version": 2,
+          "compatibility_source": "declared",
+          "check": "config-schema+parser-canMount"
+        }
+      ]
+    },
+    {
+      "game_id": "tiny_toon_pluckys_big_adventure",
+      "title": "Tiny Toon Adventures: Plucky's Big Adventure (PS1)",
+      "platform": "psx",
+      "parser_id": "psx-warthog",
+      "parser_url": "https://naminave.github.io/RDK.PG.Modules/psx/index.js",
+      "compatibility": {
+        "parser_api_version": 1,
+        "playground_api_version": 2
+      },
+      "schema_version": 3,
+      "runtime": "js-esm",
+      "description": "PS1 Warthog profile for both retail regions: resource inventory, textured/packed S3D, WEC rooms with GAME.OVL procedural floors, standalone and packed M3D assets, M3A/FRMS animations, TIM/RAW textures, STR FMVs, and XA/SPU audio.",
+      "developer": "Warthog Games",
+      "version": "2.0.5",
+      "tags": [
+        "psx",
+        "ps1",
+        "warthog",
+        "3d",
+        "s3d",
+        "packed_s3d",
+        "m3d",
+        "wec"
+      ],
+      "embed_defaults": {
+        "backgroundMode": "opaque",
+        "renderer": "webgl2",
+        "pip": false,
+        "ui": "full",
+        "type": "3d"
+      },
+      "integrity": {
+        "algorithm": "sha256",
+        "config_sha256": "96d7d9f55889ec60904bd21a3612968a846cb75f175ed3abdf538569cb84e14f"
+      },
+      "config_path": "./psx/tiny_toon_pluckys_big_adventure/config.json",
+      "readme_path": "./psx/tiny_toon_pluckys_big_adventure/README.md",
+      "regions": {
+        "USA": "SLUS_013.93",
+        "EUR": "SLES_035.47"
+      },
+      "revisions": [
+        {
+          "version": "2.0.0",
+          "parser_id": "psx-warthog",
+          "schema_version": 2,
+          "compatibility": {
+            "parser_api_version": 1,
+            "playground_api_version": 2
+          },
+          "config_path": "./psx/tiny_toon_pluckys_big_adventure/revisions/2.0.0/config.json",
+          "integrity": {
+            "algorithm": "sha256",
+            "config_sha256": "2a156374a26f53b34bf6ee1698f3318059e51bd02a65c364fcdeac0f7c680c42"
+          }
+        },
+        {
+          "version": "2.0.1",
+          "parser_id": "psx-warthog",
+          "schema_version": 3,
+          "compatibility": {
+            "parser_api_version": 1,
+            "playground_api_version": 2
+          },
+          "config_path": "./psx/tiny_toon_pluckys_big_adventure/revisions/2.0.1/config.json",
+          "integrity": {
+            "algorithm": "sha256",
+            "config_sha256": "438f92bc5c0079b0dabdfbf80f53fadce3f69f68ac2ce3570a342afcced867d5"
+          }
+        },
+        {
+          "version": "2.0.2",
+          "parser_id": "psx-warthog",
+          "schema_version": 3,
+          "compatibility": {
+            "parser_api_version": 1,
+            "playground_api_version": 2
+          },
+          "config_path": "./psx/tiny_toon_pluckys_big_adventure/revisions/2.0.2/config.json",
+          "integrity": {
+            "algorithm": "sha256",
+            "config_sha256": "b2d04ea1c35c79f4c5de6a5b6455817b8f5096b27e560ad64328d45c66a208e8"
+          }
+        },
+        {
+          "version": "2.0.3",
+          "parser_id": "psx-warthog",
+          "schema_version": 3,
+          "compatibility": {
+            "parser_api_version": 1,
+            "playground_api_version": 2
+          },
+          "config_path": "./psx/tiny_toon_pluckys_big_adventure/revisions/2.0.3/config.json",
+          "integrity": {
+            "algorithm": "sha256",
+            "config_sha256": "e867dee6166691459b2662a6ed233fb6b1f71ddd9675e21bb5ff20de912f7dde"
+          }
+        },
+        {
+          "version": "2.0.4",
+          "parser_id": "psx-warthog",
+          "schema_version": 3,
+          "compatibility": {
+            "parser_api_version": 1,
+            "playground_api_version": 2
+          },
+          "config_path": "./psx/tiny_toon_pluckys_big_adventure/revisions/2.0.4/config.json",
+          "integrity": {
+            "algorithm": "sha256",
+            "config_sha256": "04d9f14d50d4201efb436c1560f00c683e3d6f3c34154f90b5d2bb4ef78d5076"
+          }
+        },
+        {
+          "version": "2.0.5",
+          "parser_id": "psx-warthog",
+          "schema_version": 3,
+          "compatibility": {
+            "parser_api_version": 1,
+            "playground_api_version": 2
+          },
+          "config_path": "./psx/tiny_toon_pluckys_big_adventure/revisions/2.0.5/config.json",
+          "integrity": {
+            "algorithm": "sha256",
+            "config_sha256": "96d7d9f55889ec60904bd21a3612968a846cb75f175ed3abdf538569cb84e14f"
+          }
+        }
+      ],
+      "compatible_revisions": [
+        {
+          "version": "2.0.5",
+          "config_sha256": "96d7d9f55889ec60904bd21a3612968a846cb75f175ed3abdf538569cb84e14f",
+          "parser_id": "psx-warthog",
+          "parser_version": "2.1.10",
+          "parser_sha256": "7dc1130afeb53ac8d30f8aa5969ff9791813676826031cedddde408f226f08a1",
+          "parser_api_version": 1,
+          "playground_version": "2.2.17",
+          "playground_api_version": 2,
+          "compatibility_source": "declared",
+          "check": "config-schema+parser-canMount"
+        },
+        {
+          "version": "2.0.4",
+          "config_sha256": "04d9f14d50d4201efb436c1560f00c683e3d6f3c34154f90b5d2bb4ef78d5076",
+          "parser_id": "psx-warthog",
+          "parser_version": "2.1.10",
+          "parser_sha256": "7dc1130afeb53ac8d30f8aa5969ff9791813676826031cedddde408f226f08a1",
+          "parser_api_version": 1,
+          "playground_version": "2.2.17",
+          "playground_api_version": 2,
+          "compatibility_source": "declared",
+          "check": "config-schema+parser-canMount"
+        },
+        {
+          "version": "2.0.3",
+          "config_sha256": "e867dee6166691459b2662a6ed233fb6b1f71ddd9675e21bb5ff20de912f7dde",
+          "parser_id": "psx-warthog",
+          "parser_version": "2.1.10",
+          "parser_sha256": "7dc1130afeb53ac8d30f8aa5969ff9791813676826031cedddde408f226f08a1",
+          "parser_api_version": 1,
+          "playground_version": "2.2.17",
+          "playground_api_version": 2,
+          "compatibility_source": "declared",
+          "check": "config-schema+parser-canMount"
+        },
+        {
+          "version": "2.0.2",
+          "config_sha256": "b2d04ea1c35c79f4c5de6a5b6455817b8f5096b27e560ad64328d45c66a208e8",
+          "parser_id": "psx-warthog",
+          "parser_version": "2.1.10",
+          "parser_sha256": "7dc1130afeb53ac8d30f8aa5969ff9791813676826031cedddde408f226f08a1",
+          "parser_api_version": 1,
+          "playground_version": "2.2.17",
+          "playground_api_version": 2,
+          "compatibility_source": "declared",
+          "check": "config-schema+parser-canMount"
+        }
+      ]
+    },
+    {
+      "game_id": "tom_and_jerry_house_trap",
+      "title": "Tom and Jerry in House Trap (PS1)",
+      "platform": "psx",
+      "parser_id": "psx-warthog",
+      "parser_url": "https://naminave.github.io/RDK.PG.Modules/psx/index.js",
+      "compatibility": {
+        "parser_api_version": 1,
+        "playground_api_version": 2
+      },
+      "schema_version": 3,
+      "runtime": "js-esm",
+      "description": "Declarative PS1 asset inspection profile for Tom and Jerry in House Trap retail and prototype builds (.S3D, .M3D, .M3A, .WEC, .TIM/.RAW, SFX and XA audio).",
+      "developer": "Warthog Games",
+      "publisher": "NewKidCo",
+      "engine": {
+        "id": "warthog-psx",
+        "name": "Warthog PSX Engine",
+        "vendor": "Warthog Games",
+        "kind": "engine-middleware"
+      },
+      "middleware": [
+        "psx-warthog"
+      ],
+      "version": "2.0.17",
+      "tags": [
+        "psx",
+        "ps1",
+        "warthog",
+        "3d",
+        "s3d",
+        "packed_s3d",
+        "m3d",
+        "m3a",
+        "wec",
+        "xa",
+        "adpcm"
+      ],
+      "embed_defaults": {
+        "backgroundMode": "opaque",
+        "renderer": "webgl2",
+        "pip": false,
+        "ui": "full"
+      },
+      "integrity": {
+        "algorithm": "sha256",
+        "config_sha256": "5fce8295d123565cd3c21d1a3c5ab969ec4fcbe0fa03ac3abfd867597accb3b1"
+      },
+      "config_path": "./psx/tom_and_jerry_house_trap/config.json",
+      "readme_path": "./psx/tom_and_jerry_house_trap/README.md",
+      "regions": {
+        "USA": "SLUS_011.91",
+        "EUR": "SLES_031.81",
+        "JP": "SLPM_870.34"
+      },
+      "revisions": [
+        {
+          "version": "2.0.0",
+          "parser_id": "psx-warthog",
+          "schema_version": 1,
+          "compatibility": {},
+          "config_path": "./psx/tom_and_jerry_house_trap/revisions/2.0.0/config.json",
+          "integrity": {
+            "algorithm": "sha256",
+            "config_sha256": "68798cc97977a3c162b90cbc11f77baa1eebd5d1d968ea22d68ec760bf6426f9"
+          }
+        },
+        {
+          "version": "2.0.1",
+          "parser_id": "psx-warthog",
+          "schema_version": 2,
+          "compatibility": {},
+          "config_path": "./psx/tom_and_jerry_house_trap/revisions/2.0.1/config.json",
+          "integrity": {
+            "algorithm": "sha256",
+            "config_sha256": "675c49375bea52af8a6e9e100db136b1c1d2d7f5c29620e5119c1b83fef73964"
+          }
+        },
+        {
+          "version": "2.0.2",
+          "parser_id": "psx-warthog",
+          "schema_version": 2,
+          "compatibility": {
+            "parser_api_version": 1,
+            "playground_api_version": 1
+          },
+          "config_path": "./psx/tom_and_jerry_house_trap/revisions/2.0.2/config.json",
+          "integrity": {
+            "algorithm": "sha256",
+            "config_sha256": "9888287ac36faaca88d9a0c6a0b765594bc00a0b60122c8dfce5597d2b7c22f5"
+          }
+        },
+        {
+          "version": "2.0.3",
+          "parser_id": "psx-warthog",
+          "schema_version": 2,
+          "compatibility": {
+            "parser_api_version": 1,
+            "playground_api_version": 1
+          },
+          "config_path": "./psx/tom_and_jerry_house_trap/revisions/2.0.3/config.json",
+          "integrity": {
+            "algorithm": "sha256",
+            "config_sha256": "d6d4e752562d95122aae76cd4b8915d191663a99d6979454fe6dc0b5c0e8d6bd"
+          }
+        },
+        {
+          "version": "2.0.4",
+          "parser_id": "psx-warthog",
+          "schema_version": 2,
+          "compatibility": {
+            "parser_api_version": 1,
+            "playground_api_version": 1
+          },
+          "config_path": "./psx/tom_and_jerry_house_trap/revisions/2.0.4/config.json",
+          "integrity": {
+            "algorithm": "sha256",
+            "config_sha256": "3d2188010f2a5b5283f551048a162c24b894831da1eb29c0d6570a6bdf315d38"
+          }
+        },
+        {
+          "version": "2.0.5",
+          "parser_id": "psx-warthog",
+          "schema_version": 2,
+          "compatibility": {
+            "parser_api_version": 1,
+            "playground_api_version": 1
+          },
+          "config_path": "./psx/tom_and_jerry_house_trap/revisions/2.0.5/config.json",
+          "integrity": {
+            "algorithm": "sha256",
+            "config_sha256": "bfafd93fe3b91a20fc912bdbd28040a01122a3e71db87a5acfb68ec012247c58"
+          }
+        },
+        {
+          "version": "2.0.6",
+          "parser_id": "psx-warthog",
+          "schema_version": 2,
+          "compatibility": {
+            "parser_api_version": 1,
+            "playground_api_version": 1
+          },
+          "config_path": "./psx/tom_and_jerry_house_trap/revisions/2.0.6/config.json",
+          "integrity": {
+            "algorithm": "sha256",
+            "config_sha256": "e049e0f5092b4b29726bdb12e53af6a87bba8c0b40919b02eea292f7a4ad56db"
+          }
+        },
+        {
+          "version": "2.0.7",
+          "parser_id": "psx-warthog",
+          "schema_version": 2,
+          "compatibility": {
+            "parser_api_version": 1,
+            "playground_api_version": 1
+          },
+          "config_path": "./psx/tom_and_jerry_house_trap/revisions/2.0.7/config.json",
+          "integrity": {
+            "algorithm": "sha256",
+            "config_sha256": "5f4c4878d4260e7f03722318be9b20ef0be99e801d7cdc4ebd2ee58e3f7e740a"
+          }
+        },
+        {
+          "version": "2.0.8",
+          "parser_id": "psx-warthog",
+          "schema_version": 2,
+          "compatibility": {
+            "parser_api_version": 1,
+            "playground_api_version": 1
+          },
+          "config_path": "./psx/tom_and_jerry_house_trap/revisions/2.0.8/config.json",
+          "integrity": {
+            "algorithm": "sha256",
+            "config_sha256": "3939939a2423d04ab366fdd71cd23b16a899f1c086a561c6c67e4efdaf9fc9d8"
+          }
+        },
+        {
+          "version": "2.0.9",
+          "parser_id": "psx-warthog",
+          "schema_version": 2,
+          "compatibility": {
+            "parser_api_version": 1,
+            "playground_api_version": 2
+          },
+          "config_path": "./psx/tom_and_jerry_house_trap/revisions/2.0.9/config.json",
+          "integrity": {
+            "algorithm": "sha256",
+            "config_sha256": "d537bbd442cec760fdb9b7453ee20ee294b32088e37aea269b64a01be7015251"
+          }
+        },
+        {
+          "version": "2.0.10",
+          "parser_id": "psx-warthog",
+          "schema_version": 2,
+          "compatibility": {
+            "parser_api_version": 1,
+            "playground_api_version": 2
+          },
+          "config_path": "./psx/tom_and_jerry_house_trap/revisions/2.0.10/config.json",
+          "integrity": {
+            "algorithm": "sha256",
+            "config_sha256": "32958555f1ed7284994b5848c35480643aa591f29a9400fd01a14d18b15f08a6"
+          }
+        },
+        {
+          "version": "2.0.11",
+          "parser_id": "psx-warthog",
+          "schema_version": 2,
+          "compatibility": {
+            "parser_api_version": 1,
+            "playground_api_version": 2
+          },
+          "config_path": "./psx/tom_and_jerry_house_trap/revisions/2.0.11/config.json",
+          "integrity": {
+            "algorithm": "sha256",
+            "config_sha256": "9ae20ae8e93d1ddd01f25baedb2784340df5690ff05b63db54d14b53331a9924"
+          }
+        },
+        {
+          "version": "2.0.12",
+          "parser_id": "psx-warthog",
+          "schema_version": 3,
+          "compatibility": {
+            "parser_api_version": 1,
+            "playground_api_version": 2
+          },
+          "config_path": "./psx/tom_and_jerry_house_trap/revisions/2.0.12/config.json",
+          "integrity": {
+            "algorithm": "sha256",
+            "config_sha256": "10c94200ee32e29380912c676d874df4a4d0a840839a25e6ff72ee7a977db7aa"
+          }
+        },
+        {
+          "version": "2.0.13",
+          "parser_id": "psx-warthog",
+          "schema_version": 3,
+          "compatibility": {
+            "parser_api_version": 1,
+            "playground_api_version": 2
+          },
+          "config_path": "./psx/tom_and_jerry_house_trap/revisions/2.0.13/config.json",
+          "integrity": {
+            "algorithm": "sha256",
+            "config_sha256": "303b12d33500b0f94cef7a7107ded4c4931b6d9dd5fdf0a807eec57e633d0dd9"
+          }
+        },
+        {
+          "version": "2.0.14",
+          "parser_id": "psx-warthog",
+          "schema_version": 3,
+          "compatibility": {
+            "parser_api_version": 1,
+            "playground_api_version": 2
+          },
+          "config_path": "./psx/tom_and_jerry_house_trap/revisions/2.0.14/config.json",
+          "integrity": {
+            "algorithm": "sha256",
+            "config_sha256": "6af63fad307ff1b6a998c0551d92305dc4942bcfa8c19a26ec26e6d4ef86b5c5"
+          }
+        },
+        {
+          "version": "2.0.15",
+          "parser_id": "psx-warthog",
+          "schema_version": 3,
+          "compatibility": {
+            "parser_api_version": 1,
+            "playground_api_version": 2
+          },
+          "config_path": "./psx/tom_and_jerry_house_trap/revisions/2.0.15/config.json",
+          "integrity": {
+            "algorithm": "sha256",
+            "config_sha256": "385ce9fd7b54ebd7ec6a8d0eada00b5cd5a9016381893201a89806be95d0a00a"
+          }
+        },
+        {
+          "version": "2.0.16",
+          "parser_id": "psx-warthog",
+          "schema_version": 3,
+          "compatibility": {
+            "parser_api_version": 1,
+            "playground_api_version": 2
+          },
+          "config_path": "./psx/tom_and_jerry_house_trap/revisions/2.0.16/config.json",
+          "integrity": {
+            "algorithm": "sha256",
+            "config_sha256": "570d54a9a78ceab6889db6ed28a0597d39dfd7ab60aa98babd13ddd7fba806fb"
+          }
+        },
+        {
+          "version": "2.0.17",
+          "parser_id": "psx-warthog",
+          "schema_version": 3,
+          "compatibility": {
+            "parser_api_version": 1,
+            "playground_api_version": 2
+          },
+          "config_path": "./psx/tom_and_jerry_house_trap/revisions/2.0.17/config.json",
+          "integrity": {
+            "algorithm": "sha256",
+            "config_sha256": "5fce8295d123565cd3c21d1a3c5ab969ec4fcbe0fa03ac3abfd867597accb3b1"
+          }
+        }
+      ],
+      "compatible_revisions": [
+        {
+          "version": "2.0.17",
+          "config_sha256": "5fce8295d123565cd3c21d1a3c5ab969ec4fcbe0fa03ac3abfd867597accb3b1",
+          "parser_id": "psx-warthog",
+          "parser_version": "2.1.10",
+          "parser_sha256": "7dc1130afeb53ac8d30f8aa5969ff9791813676826031cedddde408f226f08a1",
+          "parser_api_version": 1,
+          "playground_version": "2.2.17",
+          "playground_api_version": 2,
+          "compatibility_source": "declared",
+          "check": "config-schema+parser-canMount"
+        },
+        {
+          "version": "2.0.16",
+          "config_sha256": "570d54a9a78ceab6889db6ed28a0597d39dfd7ab60aa98babd13ddd7fba806fb",
+          "parser_id": "psx-warthog",
+          "parser_version": "2.1.10",
+          "parser_sha256": "7dc1130afeb53ac8d30f8aa5969ff9791813676826031cedddde408f226f08a1",
+          "parser_api_version": 1,
+          "playground_version": "2.2.17",
+          "playground_api_version": 2,
+          "compatibility_source": "declared",
+          "check": "config-schema+parser-canMount"
+        },
+        {
+          "version": "2.0.15",
+          "config_sha256": "385ce9fd7b54ebd7ec6a8d0eada00b5cd5a9016381893201a89806be95d0a00a",
+          "parser_id": "psx-warthog",
+          "parser_version": "2.1.10",
+          "parser_sha256": "7dc1130afeb53ac8d30f8aa5969ff9791813676826031cedddde408f226f08a1",
+          "parser_api_version": 1,
+          "playground_version": "2.2.17",
+          "playground_api_version": 2,
+          "compatibility_source": "declared",
+          "check": "config-schema+parser-canMount"
+        },
+        {
+          "version": "2.0.14",
+          "config_sha256": "6af63fad307ff1b6a998c0551d92305dc4942bcfa8c19a26ec26e6d4ef86b5c5",
+          "parser_id": "psx-warthog",
+          "parser_version": "2.1.10",
+          "parser_sha256": "7dc1130afeb53ac8d30f8aa5969ff9791813676826031cedddde408f226f08a1",
+          "parser_api_version": 1,
+          "playground_version": "2.2.17",
+          "playground_api_version": 2,
+          "compatibility_source": "declared",
+          "check": "config-schema+parser-canMount"
+        }
+      ]
+    },
+    {
+      "game_id": "vigilante_8_demo",
+      "title": "Vigilante 8 (Europe) (Demo) (PS1)",
+      "platform": "psx",
+      "parser_id": "psx-luxoflux",
+      "parser_url": "https://naminave.github.io/RDK.PG.Modules/psx/engines/luxoflux/index.js",
+      "compatibility": {
+        "parser_api_version": 1,
+        "playground_api_version": 2
+      },
+      "schema_version": 3,
+      "runtime": "js-esm",
+      "description": "Experimental Luxoflux IFF/XOBF PS1 profile for Vigilante 8 (Europe) (Demo): 4 .EXP containers (45 XOBFs, 539 valid meshes, 796 TIM textures), .SND SPU ADPCM banks (diff=0), WARNING.TIM, and 2 MDEC .STR FMVs.",
+      "developer": "Luxoflux",
+      "publisher": "Activision",
+      "engine": {
+        "id": "luxoflux-psx",
+        "name": "Luxoflux IFF/XOBF PSX Engine",
+        "vendor": "Luxoflux",
+        "kind": "engine-proprietary"
+      },
+      "middleware": [
+        "psx-luxoflux"
+      ],
+      "version": "2.0.0",
+      "experimental": true,
+      "tags": [
+        "psx",
+        "ps1",
+        "luxoflux",
+        "iff",
+        "xobf",
+        "snd",
+        "tim",
+        "str",
+        "experimental"
+      ],
+      "integrity": {
+        "algorithm": "sha256",
+        "config_sha256": "d4013015209908185ce98031dd3f4bb958e4b517538be0ffc6b80a292590eb09"
+      },
+      "config_path": "./psx/vigilante_8_demo/config.json",
+      "readme_path": "./psx/vigilante_8_demo/README.md",
+      "regions": {
+        "EUR": "SLED_012.50"
+      },
+      "revisions": [
+        {
+          "version": "2.0.0",
+          "parser_id": "psx-luxoflux",
+          "schema_version": 3,
+          "compatibility": {
+            "parser_api_version": 1,
+            "playground_api_version": 2
+          },
+          "config_path": "./psx/vigilante_8_demo/revisions/2.0.0/config.json",
+          "integrity": {
+            "algorithm": "sha256",
+            "config_sha256": "d4013015209908185ce98031dd3f4bb958e4b517538be0ffc6b80a292590eb09"
+          }
+        }
+      ],
+      "compatible_revisions": [
+        {
+          "version": "2.0.0",
+          "config_sha256": "d4013015209908185ce98031dd3f4bb958e4b517538be0ffc6b80a292590eb09",
+          "parser_id": "psx-luxoflux",
+          "parser_version": "2.0.2",
+          "parser_sha256": "780c2bfee0ae5c515569f927317d1e8e750ea69009af2794158370476b7c7cd3",
+          "parser_api_version": 1,
+          "playground_version": "2.2.17",
+          "playground_api_version": 2,
+          "compatibility_source": "declared",
+          "check": "config-schema+parser-canMount"
+        }
+      ]
+    }
+  ],
+  "by_exe": {
+    "SLUS_009.14": {
+      "game_id": "army_men_sarges_heroes",
+      "experimental": true,
+      "region": "USA",
+      "platform": "psx",
+      "parser_id": "psx-3do",
+      "parser_url": "https://naminave.github.io/RDK.PG.Modules/psx/engines/3do/index.js",
+      "config_path": "./psx/army_men_sarges_heroes/config.json"
+    },
+    "SLUS_013.63": {
+      "game_id": "chrono_trigger",
+      "experimental": true,
+      "region": "USA",
+      "platform": "psx",
+      "parser_id": "psx-square",
+      "parser_url": "https://naminave.github.io/RDK.PG.Modules/psx/engines/square/index.js",
+      "config_path": "./psx/chrono_trigger/config.json"
+    },
+    "SLPS_017.62": {
+      "game_id": "pepsiman",
+      "experimental": true,
+      "region": "JP",
+      "platform": "psx",
+      "parser_id": "psx-kid",
+      "parser_url": "https://naminave.github.io/RDK.PG.Modules/psx/engines/kid/index.js",
+      "config_path": "./psx/pepsiman/config.json"
+    },
+    "SLUS_013.93": {
+      "game_id": "tiny_toon_pluckys_big_adventure",
+      "region": "USA",
+      "platform": "psx",
+      "parser_id": "psx-warthog",
+      "parser_url": "https://naminave.github.io/RDK.PG.Modules/psx/index.js",
+      "config_path": "./psx/tiny_toon_pluckys_big_adventure/config.json"
+    },
+    "SLES_035.47": {
+      "game_id": "tiny_toon_pluckys_big_adventure",
+      "region": "EUR",
+      "platform": "psx",
+      "parser_id": "psx-warthog",
+      "parser_url": "https://naminave.github.io/RDK.PG.Modules/psx/index.js",
+      "config_path": "./psx/tiny_toon_pluckys_big_adventure/config.json"
+    },
+    "SLUS_011.91": {
+      "game_id": "tom_and_jerry_house_trap",
+      "region": "USA",
+      "platform": "psx",
+      "parser_id": "psx-warthog",
+      "parser_url": "https://naminave.github.io/RDK.PG.Modules/psx/index.js",
+      "config_path": "./psx/tom_and_jerry_house_trap/config.json"
+    },
+    "SLES_031.81": {
+      "game_id": "tom_and_jerry_house_trap",
+      "region": "EUR",
+      "platform": "psx",
+      "parser_id": "psx-warthog",
+      "parser_url": "https://naminave.github.io/RDK.PG.Modules/psx/index.js",
+      "config_path": "./psx/tom_and_jerry_house_trap/config.json"
+    },
+    "SLPM_870.34": {
+      "game_id": "tom_and_jerry_house_trap",
+      "region": "JP",
+      "platform": "psx",
+      "parser_id": "psx-warthog",
+      "parser_url": "https://naminave.github.io/RDK.PG.Modules/psx/index.js",
+      "config_path": "./psx/tom_and_jerry_house_trap/config.json"
+    },
+    "SLED_012.50": {
+      "game_id": "vigilante_8_demo",
+      "experimental": true,
+      "region": "EUR",
+      "platform": "psx",
+      "parser_id": "psx-luxoflux",
+      "parser_url": "https://naminave.github.io/RDK.PG.Modules/psx/engines/luxoflux/index.js",
+      "config_path": "./psx/vigilante_8_demo/config.json"
+    }
+  }
+}

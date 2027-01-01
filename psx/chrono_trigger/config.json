@@ -1,0 +1,150 @@
+{
+  "schema": "rdk-playground-config/v3",
+  "schema_version": 3,
+  "game_id": "chrono_trigger",
+  "title": "Chrono Trigger (PS1)",
+  "platform": "psx",
+  "parser_id": "psx-square",
+  "experimental": true,
+  "runtime": "js-esm",
+  "compatibility": {
+    "parser_api_version": 1,
+    "playground_api_version": 2
+  },
+  "version": "2.0.0",
+  "description": "Experimental Square/TOSE ISO-tree PS1 profile for Chrono Trigger (Final Fantasy Chronicles USA Beta 2001-05-19): standalone .TIM (25), sector-aligned TIM packs, 2-level MAP_TIM.BIN container, .STR FMVs/SFX (21), SNTp/CROSSE/CHRONO.VB audio banks (credits mention Minoru Akao; 0 AKAO binary headers), and embedded 4MB SNES HiROM (ROM.BIN).",
+  "developer": "TOSE",
+  "publisher": "Square",
+  "engine": {
+    "id": "square-psx",
+    "name": "Square / TOSE PSX Port Engine",
+    "vendor": "Square",
+    "kind": "engine-middleware"
+  },
+  "middleware": [
+    "psx-square"
+  ],
+  "tags": [
+    "psx",
+    "ps1",
+    "square",
+    "tose",
+    "iso_tree",
+    "tim",
+    "str",
+    "sntp",
+    "experimental"
+  ],
+  "disc": {
+    "layout": "iso_tree",
+    "sector_raw_bytes": 2352,
+    "mode2_form1_user_offset": 24,
+    "mode2_form1_user_bytes": 2048,
+    "mode2_subheader_offset": 16,
+    "mode2_form2_stride_bytes": 2336,
+    "extract_loose_files": false,
+    "executables": [
+      "SLUS_013.63"
+    ]
+  },
+  "regions": {
+    "USA": {
+      "exe": "SLUS_013.63",
+      "serial": "SLUS-01363",
+      "build_type": "beta",
+      "build_date": "2001-05-19",
+      "disc_size_bytes": 547470336,
+      "notes": "Final Fantasy Chronicles - Chrono Trigger (USA) (Beta) (2001-05-19); 87 ISO entries."
+    }
+  },
+  "formats": {
+    "tim_packs": {
+      "alignment_bytes": 2048,
+      "max_preview_per_pack": 8,
+      "files": [
+        "DATA/LASS.BIN",
+        "IMAI/ENDPICS.BIN",
+        "IMAI/PICCHARA.BIN",
+        "IMAI/TECPICG.BIN"
+      ]
+    },
+    "offset_tables": {
+      "notes": "Square/TOSE u32 count + u32 offsets[count] containers.",
+      "files": {
+        "IMAI/MAP_TIM.BIN": {
+          "outer_count": 4,
+          "outer_offsets": [
+            "0x800",
+            "0x1b6b000",
+            "0x374f000",
+            "0x4fa2800"
+          ],
+          "notes": "Chunks 0..2 contain 128 sub-entries starting at +0x800; chunk 3 starts with a TIM."
+        },
+        "SND/CROBGM.BIN": {
+          "outer_count": 2,
+          "magic_entry0": "SNTp"
+        },
+        "SND/OMKBGM.BIN": {
+          "outer_count": 2,
+          "magic_entry0": "SNTp"
+        },
+        "SND/CROSSE.BIN": {
+          "outer_count": 5
+        }
+      }
+    },
+    "audio_banks": {
+      "driver_format": "sntp_seq_0x22_0x23",
+      "sntp_header_counts": {
+        "SND/CROBGM.BIN": 102,
+        "SND/OMKBGM.BIN": 97
+      },
+      "slot_layouts": {
+        "SND/CROBGM.BIN": {
+          "loader": "SLUS_013.63 func_8003F2D4",
+          "base_slot_bytes": 20480,
+          "double_slot_bytes": 40960,
+          "interval_histogram": {
+            "0x5000": 96,
+            "0xA000": 5
+          },
+          "outer_table_0x0c_0xfc_count": 11
+        },
+        "SND/OMKBGM.BIN": {
+          "loader": "SLUS_013.63 func_8003F314",
+          "base_slot_bytes": 36864,
+          "interval_histogram": {
+            "0x9000": 96
+          },
+          "outer_table_0x0c_0xfc_count": 28
+        }
+      },
+      "sequence_magics": {
+        "bgm": "0x22",
+        "sfx": "0x23",
+        "validator": "SLUS_013.63 func_80041C00"
+      },
+      "chrono_vb": {
+        "path": "SND/CHRONO.VB",
+        "size_bytes": 407584,
+        "format": "psx_spu_adpcm_raw",
+        "end_flag_segments": 131,
+        "segments_over_16_bytes": 87,
+        "trailing_bytes_after_last_end_flag": 0
+      },
+      "akao_binary_headers_found": 0,
+      "notes": "Overlays contain credit strings for Minoru Akao ('SOUND ENGINEER'), NOT AKAO binary chunks. Music uses Square/TOSE SNTp banks (func_80045BC0) + 0x22/0x23 sequences (func_80041C00) + SpuSetVoiceNote driver + raw SPU ADPCM."
+    },
+    "embedded_snes_rom": {
+      "path": "ROM.BIN",
+      "size_bytes": 4194304,
+      "mapping": "hirom",
+      "internal_title_offset": "0xFFC0",
+      "internal_title": "CHRONO TRIGGER"
+    }
+  },
+  "ui_and_video": {
+    "video_fps": 15
+  }
+}

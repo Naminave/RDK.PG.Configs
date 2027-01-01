@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Redirecting to RDK.PG — Tom &amp; Jerry in House Trap</title>
+  <script>
+    const base = 'https://naminave.github.io/RDK.PG/';
+    const parserUrl = 'https://naminave.github.io/RDK.PG.Modules/psx/index.js';
+    const cfgUrl = new URL('./config.json', window.location.href).href;
+    const target = `${base}?config=${encodeURIComponent(cfgUrl)}&parser=${encodeURIComponent(parserUrl)}`;
+    window.location.replace(target);
+  </script>
+</head>
+<body>
+  <p>Redirecting to <a href="https://naminave.github.io/RDK.PG/">RDK.PG</a>...</p>
+</body>
+</html>

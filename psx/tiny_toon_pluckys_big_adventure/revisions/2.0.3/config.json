@@ -1,0 +1,487 @@
+{
+  "schema": "rdk-playground-config/v3",
+  "schema_version": 3,
+  "game_id": "tiny_toon_pluckys_big_adventure",
+  "title": "Tiny Toon Adventures: Plucky's Big Adventure (PS1)",
+  "experimental": true,
+  "platform": "psx",
+  "parser_id": "psx-warthog",
+  "runtime": "js-esm",
+  "compatibility": {
+    "parser_api_version": 1,
+    "playground_api_version": 2
+  },
+  "description": "PS1 Warthog profile for both retail regions: resource inventory, textured/packed S3D, WEC rooms, standalone and packed M3D assets. Character-to-VCT color mappings remain unverified.",
+  "developer": "Warthog Games",
+  "version": "2.0.3",
+  "tags": [
+    "psx",
+    "ps1",
+    "warthog",
+    "3d",
+    "s3d",
+    "packed_s3d",
+    "m3d",
+    "wec"
+  ],
+  "embed_defaults": {
+    "backgroundMode": "opaque",
+    "renderer": "webgl2",
+    "pip": false,
+    "ui": "full",
+    "type": "3d"
+  },
+  "sources": [
+    {
+      "id": "Resources",
+      "label": "Resources",
+      "kind": "resource_container",
+      "entry": "RESOURCE.RES"
+    }
+  ],
+  "regions": {
+    "USA": {
+      "exe": "SLUS_013.93",
+      "resource_lba": 23,
+      "resource_entries": 362,
+      "refresh_rate_hz": 59.94,
+      "overlay_load_vma": "0x800532C8"
+    },
+    "EUR": {
+      "exe": "SLES_035.47",
+      "resource_lba": 23,
+      "resource_entries": 362,
+      "refresh_rate_hz": 50,
+      "overlay_load_vma": "0x800532C8"
+    }
+  },
+  "disc": {
+    "sector_raw_bytes": 2352,
+    "mode2_form1_user_offset": 24,
+    "mode2_form1_user_bytes": 2048,
+    "mode2_subheader_offset": 16,
+    "mode2_form2_stride_bytes": 2336,
+    "resource_container": "RESOURCE.RES",
+    "resource_table": {
+      "offset": 0,
+      "stride": 8
+    },
+    "exe_anchor": "FRONTEND.OVL\u0000",
+    "overlays": {
+      "frontend": {
+        "path": "FRONTEND.OVL"
+      },
+      "game": {
+        "path": "GAME.OVL"
+      }
+    }
+  },
+  "containers": {
+    "concat": {
+      "header_bytes": 8,
+      "fields": [
+        "uint32 payload_size",
+        "uint32 byte_sum_checksum"
+      ],
+      "padding_alignment": 64
+    }
+  },
+  "textures": {
+    "tpage_dir": "GRAPHICS\\GAME",
+    "tpage_range": [
+      8,
+      28
+    ],
+    "tpage_clut_bank": 15,
+    "tpage_bytes": 32768,
+    "coordinate_handedness": [
+      1,
+      -1,
+      -1
+    ]
+  },
+  "audio": {
+    "xa": {
+      "path": "AUDIO\\GAME\\TRACKINF.XAR",
+      "sample_rate": 37800,
+      "form2_stride": 2336
+    }
+  },
+  "sprites": {
+    "entry_bytes": 16,
+    "atlases": {
+      "game_objects": {
+        "bot": "GRAPHICS\\GAME\\ONE512.BOT",
+        "inf": "GRAPHICS\\GAME\\ONE.INF",
+        "vram_origin": [
+          512,
+          256
+        ],
+        "vram_wh": [
+          512,
+          256
+        ]
+      },
+      "locker": {
+        "bot": "GRAPHICS\\GAME\\LOCKER.BOT",
+        "inf": "GRAPHICS\\GAME\\LOCKER.INF",
+        "vram_origin": [
+          512,
+          256
+        ],
+        "vram_wh": [
+          512,
+          256
+        ]
+      },
+      "frontend": {
+        "bot": "GRAPHICS\\FRONTEND\\FEONE.BOT",
+        "inf": "GRAPHICS\\FRONTEND\\FEONE.INF",
+        "vram_origin": [
+          320,
+          256
+        ],
+        "vram_wh": [
+          704,
+          256
+        ]
+      }
+    }
+  },
+  "ui_and_video": {
+    "video_fps": 15,
+    "videos": [
+      "FILMS\\CONSNTSC.STR",
+      "FILMS\\CONSPAL.STR",
+      "FILMS\\PALROAR.STR",
+      "FILMS\\ROAR.STR"
+    ]
+  },
+  "models": {
+    "s3d": {
+      "magic": ".S3D",
+      "vert_stride": 8,
+      "vert_index_shift": 3,
+      "ft3": {
+        "stride": 16,
+        "uv_perm": [
+          1,
+          2,
+          0
+        ],
+        "clut_off": 10,
+        "tpage_off": 14,
+        "uv_offsets": [
+          [
+            6,
+            7
+          ],
+          [
+            8,
+            9
+          ],
+          [
+            12,
+            13
+          ]
+        ]
+      },
+      "ft4": {
+        "stride": 20,
+        "uv_perm": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "clut_off": 10,
+        "tpage_off": 14,
+        "uv_offsets": [
+          [
+            8,
+            9
+          ],
+          [
+            12,
+            13
+          ],
+          [
+            16,
+            17
+          ],
+          [
+            18,
+            19
+          ]
+        ]
+      }
+    },
+    "m3d_files": [
+      {
+        "path": "GRAPHICS\\FRONTEND\\BABSEND.M3D",
+        "key": "BABSEND"
+      },
+      {
+        "path": "GRAPHICS\\FRONTEND\\BUSTEND.M3D",
+        "key": "BUSTEND"
+      },
+      {
+        "path": "GRAPHICS\\FRONTEND\\CROWEND.M3D",
+        "key": "CROWEND"
+      },
+      {
+        "path": "GRAPHICS\\FRONTEND\\ELMYREND.M3D",
+        "key": "ELMYREND"
+      },
+      {
+        "path": "GRAPHICS\\FRONTEND\\GOGOEND.M3D",
+        "key": "GOGOEND"
+      },
+      {
+        "path": "GRAPHICS\\FRONTEND\\HAMTEND.M3D",
+        "key": "HAMTEND"
+      },
+      {
+        "path": "GRAPHICS\\FRONTEND\\MAXEND.M3D",
+        "key": "MAXEND"
+      },
+      {
+        "path": "GRAPHICS\\FRONTEND\\PLUKEND.M3D",
+        "key": "PLUKEND"
+      },
+      {
+        "path": "GRAPHICS\\FRONTEND\\SHIRLEND.M3D",
+        "key": "SHIRLEND"
+      },
+      {
+        "path": "GRAPHICS\\GAME\\ANVIL.M3D",
+        "key": "ANVIL"
+      },
+      {
+        "path": "GRAPHICS\\GAME\\BABS1.M3D",
+        "key": "BABS1"
+      },
+      {
+        "path": "GRAPHICS\\GAME\\BABS2.M3D",
+        "key": "BABS2"
+      },
+      {
+        "path": "GRAPHICS\\GAME\\BABSINT.M3D",
+        "key": "BABSINT"
+      },
+      {
+        "path": "GRAPHICS\\GAME\\BUSTER1.M3D",
+        "key": "BUSTER1"
+      },
+      {
+        "path": "GRAPHICS\\GAME\\BUSTER2.M3D",
+        "key": "BUSTER2"
+      },
+      {
+        "path": "GRAPHICS\\GAME\\BUSTINT.M3D",
+        "key": "BUSTINT"
+      },
+      {
+        "path": "GRAPHICS\\GAME\\COMP.M3D",
+        "key": "COMP"
+      },
+      {
+        "path": "GRAPHICS\\GAME\\COOK1.M3D",
+        "key": "COOK1"
+      },
+      {
+        "path": "GRAPHICS\\GAME\\COOK2.M3D",
+        "key": "COOK2"
+      },
+      {
+        "path": "GRAPHICS\\GAME\\CROW.M3D",
+        "key": "CROW"
+      },
+      {
+        "path": "GRAPHICS\\GAME\\ELMYRA.M3D",
+        "key": "ELMYRA"
+      },
+      {
+        "path": "GRAPHICS\\GAME\\ELMYRINT.M3D",
+        "key": "ELMYRINT"
+      },
+      {
+        "path": "GRAPHICS\\GAME\\GOGO.M3D",
+        "key": "GOGO"
+      },
+      {
+        "path": "GRAPHICS\\GAME\\HAMTINT.M3D",
+        "key": "HAMTINT"
+      },
+      {
+        "path": "GRAPHICS\\GAME\\HAMTON1.M3D",
+        "key": "HAMTON1"
+      },
+      {
+        "path": "GRAPHICS\\GAME\\HAMTON2.M3D",
+        "key": "HAMTON2"
+      },
+      {
+        "path": "GRAPHICS\\GAME\\LAUNCHER.M3D",
+        "key": "LAUNCHER"
+      },
+      {
+        "path": "GRAPHICS\\GAME\\MAX.M3D",
+        "key": "MAX"
+      },
+      {
+        "path": "GRAPHICS\\GAME\\PBIKE.M3D",
+        "key": "PBIKE"
+      },
+      {
+        "path": "GRAPHICS\\GAME\\PFLAT.M3D",
+        "key": "PFLAT"
+      },
+      {
+        "path": "GRAPHICS\\GAME\\PLUCKY1.M3D",
+        "key": "PLUCKY1"
+      },
+      {
+        "path": "GRAPHICS\\GAME\\PLUCKY2.M3D",
+        "key": "PLUCKY2"
+      },
+      {
+        "path": "GRAPHICS\\GAME\\PLUKINT.M3D",
+        "key": "PLUKINT"
+      },
+      {
+        "path": "GRAPHICS\\GAME\\SHIRLEY.M3D",
+        "key": "SHIRLEY"
+      }
+    ],
+    "m3d_containers": [
+      "GRAPHICS\\GAME\\CONBABS.BIN",
+      "GRAPHICS\\GAME\\CONBABSF.BIN",
+      "GRAPHICS\\GAME\\CONBABSG.BIN",
+      "GRAPHICS\\GAME\\CONBUST.BIN",
+      "GRAPHICS\\GAME\\CONBUSTF.BIN",
+      "GRAPHICS\\GAME\\CONBUSTG.BIN",
+      "GRAPHICS\\GAME\\CONCOOK1.BIN",
+      "GRAPHICS\\GAME\\CONCOOK2.BIN",
+      "GRAPHICS\\GAME\\CONCROW.BIN",
+      "GRAPHICS\\GAME\\CONELMR.BIN",
+      "GRAPHICS\\GAME\\CONELMRF.BIN",
+      "GRAPHICS\\GAME\\CONELMRG.BIN",
+      "GRAPHICS\\GAME\\CONGAME.BIN",
+      "GRAPHICS\\GAME\\CONGAMEF.BIN",
+      "GRAPHICS\\GAME\\CONGAMEG.BIN",
+      "GRAPHICS\\GAME\\CONGOGO.BIN",
+      "GRAPHICS\\GAME\\CONGOGOF.BIN",
+      "GRAPHICS\\GAME\\CONGOGOG.BIN",
+      "GRAPHICS\\GAME\\CONHAMT.BIN",
+      "GRAPHICS\\GAME\\CONHAMTF.BIN",
+      "GRAPHICS\\GAME\\CONHAMTG.BIN",
+      "GRAPHICS\\GAME\\CONINTR.BIN",
+      "GRAPHICS\\GAME\\CONINTRF.BIN",
+      "GRAPHICS\\GAME\\CONINTRG.BIN",
+      "GRAPHICS\\GAME\\CONMAX.BIN",
+      "GRAPHICS\\GAME\\CONMAXF.BIN",
+      "GRAPHICS\\GAME\\CONMAXG.BIN",
+      "GRAPHICS\\GAME\\CONPLEND.BIN",
+      "GRAPHICS\\GAME\\CONPLUK.BIN",
+      "GRAPHICS\\GAME\\CONPLUKF.BIN",
+      "GRAPHICS\\GAME\\CONPLUKG.BIN",
+      "GRAPHICS\\GAME\\CONSHRL.BIN",
+      "GRAPHICS\\GAME\\CONSHRLF.BIN",
+      "GRAPHICS\\GAME\\CONSHRLG.BIN"
+    ],
+    "vct_dir": "GRAPHICS\\GAME",
+    "actors": {
+      "BABS1": {
+        "eyes_m3a": "BABSEYES.M3A"
+      },
+      "BABS2": {
+        "eyes_m3a": "BABSEYES.M3A"
+      },
+      "BABSINT": {
+        "eyes_m3a": "IBABSEYE.M3A"
+      },
+      "BABSEND": {
+        "eyes_m3a": "BABSEYES.M3A"
+      },
+      "BUSTER1": {
+        "eyes_m3a": "BUSTEYES.M3A"
+      },
+      "BUSTER2": {
+        "eyes_m3a": "BUSTEYES.M3A"
+      },
+      "BUSTINT": {
+        "eyes_m3a": "IBUSTEYE.M3A"
+      },
+      "BUSTEND": {
+        "eyes_m3a": "BUSTEYES.M3A"
+      },
+      "ELMYRA": {
+        "eyes_m3a": "ELMYEYES.M3A"
+      },
+      "ELMYRINT": {
+        "eyes_m3a": "IELMYEYE.M3A"
+      },
+      "ELMYREND": {
+        "eyes_m3a": "ELMYEYES.M3A"
+      },
+      "GOGO": {
+        "eyes_m3a": "GOGOEYES.M3A"
+      },
+      "GOGOEND": {
+        "eyes_m3a": "GOGOEYES.M3A"
+      },
+      "HAMTON1": {
+        "eyes_m3a": "HAMTEYES.M3A"
+      },
+      "HAMTON2": {
+        "eyes_m3a": "HAMTEYES.M3A"
+      },
+      "HAMTINT": {
+        "eyes_m3a": "IHAMTEYE.M3A"
+      },
+      "HAMTEND": {
+        "eyes_m3a": "HAMTEYES.M3A"
+      },
+      "MAX": {
+        "eyes_m3a": "MAXEYESL.M3A",
+        "auto_blink": false
+      },
+      "MAXEND": {
+        "eyes_m3a": "MAXEYESL.M3A",
+        "auto_blink": false
+      },
+      "PLUCKY1": {
+        "eyes_m3a": "PLUKEYES.M3A"
+      },
+      "PLUCKY2": {
+        "eyes_m3a": "PLUKEYES.M3A"
+      },
+      "PLUKINT": {
+        "eyes_m3a": "IPLUKEYE.M3A"
+      },
+      "PLUKEND": {
+        "eyes_m3a": "PLUKEYES.M3A"
+      },
+      "SHIRLEY": {
+        "eyes_m3a": "SHIREYES.M3A",
+        "auto_blink": false
+      }
+    }
+  },
+  "m3a": {
+    "dir": "GRAPHICS\\GAME",
+    "magic": "FRMS",
+    "tri_base_bytes": 12,
+    "quad_base_bytes": 14,
+    "delta_bytes": 6,
+    "delta_mode": "u8_wrap_add"
+  },
+  "levels": {
+    "wec_standard": {
+      "room_header_bytes": 20,
+      "prop_stride_bytes": 12,
+      "nav_cell_bytes": 8
+    }
+  }
+}
